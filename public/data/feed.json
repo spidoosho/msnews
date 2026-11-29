@@ -8293,33 +8293,5 @@
   "topics": [
    "Agents"
   ]
- },
- {
-  "id": "blog:https://www.microsoft.com/en-us/copilot/blog/2026/06/02/announcing-the-new-work-iq-apis",
-  "type": "blog",
-  "sourceId": "ms-365-blog",
-  "source": "Microsoft Copilot Blog",
-  "title": "Announcing the new Work IQ APIs",
-  "text": "Work IQ is a new intelligence layer for Microsoft 365, designed to understand how work gets done across your organizations. The post Announcing the new Work IQ APIs appeared first on AI at Work Blog .",
-  "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/02/announcing-the-new-work-iq-apis/",
-  "image": null,
-  "publishedAt": "2026-06-02T17:00:15.000Z",
-  "topics": []
- },
- {
-  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-teaching-ai-to-work-the-way-you-do",
-  "type": "blog",
-  "sourceId": "ms-copilot-studio-blog",
-  "source": "Copilot Studio Blog",
-  "title": "Frontier Tuning: Teaching AI to work the way you do",
-  "text": "Frontier Tuning introduces a new way to tune AI agents around your organization’s workflows, internal knowledge, and compliance safeguards. The post Frontier Tuning: Teaching AI to work the way you do appeared first on Microsoft Copilot Blog .",
-  "url": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-teaching-ai-to-work-the-way-you-do/",
-  "image": null,
-  "publishedAt": "2026-06-02T17:00:00.000Z",
-  "topics": [
-   "Copilot",
-   "Copilot Studio",
-   "Agents"
-  ]
  }
 ]
