@@ -1,5 +1,65 @@
 [
  {
+  "id": "youtube:GWMZwz1GF5E",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Tracking Changes In Your Docs With Copilot In Word​",
+  "text": "When you have multiple rounds of edits, it’s hard to remember what changed and why. That's why CVP Drena Kusari tracks changes with Copilot in Word to discover outdated areas in her document and make edits that allow her to complete her final draft without second guessing…",
+  "url": "https://www.youtube.com/watch?v=GWMZwz1GF5E",
+  "image": "https://i.ytimg.com/vi/GWMZwz1GF5E/hqdefault.jpg",
+  "publishedAt": "2026-11-30T17:00:30.000Z",
+  "topics": [
+   "Copilot",
+   "Word"
+  ]
+ },
+ {
+  "id": "youtube:Vq8yN_n3wHs",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Public Sector updates for Copilot | Mondays at Microsoft (Episode 99)",
+  "text": "Public Sector updates for Copilot | Mondays at Microsoft (Episode 99)",
+  "url": "https://www.youtube.com/watch?v=Vq8yN_n3wHs",
+  "image": "https://i.ytimg.com/vi/Vq8yN_n3wHs/hqdefault.jpg",
+  "publishedAt": "2026-11-30T16:07:08.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "youtube:xaHIkCQxqm4",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Autopilot in Copilot: Expense Reports on a Remote Computer",
+  "text": "Can an AI agent fill out your expense report in a web app? Autopilot in Microsoft Copilot finds the receipts in your inbox, then enters each line item and uploads receipts in your business web app from a browser on a Remote Computer. It pauses for your input on charges like a…",
+  "url": "https://www.youtube.com/watch?v=xaHIkCQxqm4",
+  "image": "https://i.ytimg.com/vi/xaHIkCQxqm4/hqdefault.jpg",
+  "publishedAt": "2026-11-30T14:45:12.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:4Tfy0XnsUsw",
+  "type": "youtube",
+  "sourceId": "yt-reza",
+  "source": "Reza Dorrani",
+  "title": "Build Apps, Agents & Workflows with Microsoft Copilot Cowork",
+  "text": "Build business apps, AI agents and automated workflows from a single document with just a few prompts in Microsoft Copilot Cowork! At Microsoft Ignite 2026, app building in Copilot Cowork became generally available alongside Copilot Managed Runtime. In this video, I put it to…",
+  "url": "https://www.youtube.com/watch?v=4Tfy0XnsUsw",
+  "image": "https://i.ytimg.com/vi/4Tfy0XnsUsw/hqdefault.jpg",
+  "publishedAt": "2026-11-30T12:30:09.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork",
+   "Agents"
+  ]
+ },
+ {
   "id": "youtube:z9zlXDemUFU",
   "type": "youtube",
   "sourceId": "yt-community-learning",
