@@ -1,5 +1,19 @@
 [
  {
+  "id": "youtube:fFRJt50zWfg",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Copilot Code Prompt Tips: Add Detail",
+  "text": "How detailed should your Copilot Code prompt be? The more detail you give it, the closer the result matches what you expect. This prompt describes the business problem, the layout, color behavior based on revenue thresholds, a marketing investment slider, and the budgeting and…",
+  "url": "https://www.youtube.com/watch?v=fFRJt50zWfg",
+  "image": "https://i.ytimg.com/vi/fFRJt50zWfg/hqdefault.jpg",
+  "publishedAt": "2026-11-29T18:00:39.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
   "id": "youtube:tVzWShksE80",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -8276,20 +8290,6 @@
   "url": "https://www.youtube.com/watch?v=X5IvkUxfqms",
   "image": "https://i.ytimg.com/vi/X5IvkUxfqms/hqdefault.jpg",
   "publishedAt": "2026-06-03T00:38:58.000Z",
-  "topics": [
-   "Agents"
-  ]
- },
- {
-  "id": "blog:https://www.microsoft.com/en-us/copilot/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent",
-  "type": "blog",
-  "sourceId": "ms-365-blog",
-  "source": "Microsoft Copilot Blog",
-  "title": "Introducing Microsoft Scout: Your always-on personal agent",
-  "text": "Microsoft Scout is integrated across the Microsoft 365 apps you use every day, keeping it grounded in your flow of work. The post Introducing Microsoft Scout: Your always-on personal agent appeared first on AI at Work Blog .",
-  "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/",
-  "image": null,
-  "publishedAt": "2026-06-02T18:00:00.000Z",
   "topics": [
    "Agents"
   ]
