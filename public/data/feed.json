@@ -1,5 +1,76 @@
 [
  {
+  "id": "youtube:Y4pvulITcaM",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Beyond the Link: Full Fidelity SharePoint News in Viva Engage",
+  "text": "📺 This demo introduces cross-posting SharePoint News to Viva Engage with full-fidelity rendering and a shared conversation. Reetik Chandra shows how SharePoint news authors can publish an existing news post to an Engage community or storyline, retaining its layout, backgrounds,…",
+  "url": "https://www.youtube.com/watch?v=Y4pvulITcaM",
+  "image": "https://i.ytimg.com/vi/Y4pvulITcaM/hqdefault.jpg",
+  "publishedAt": "2026-12-01T08:10:10.000Z",
+  "topics": [
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:Vq8yN_n3wHs",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Public Sector updates for Copilot | Mondays at Microsoft (Episode 99)",
+  "text": "Public Sector updates for Copilot | Mondays at Microsoft (Episode 99)",
+  "url": "https://www.youtube.com/watch?v=Vq8yN_n3wHs",
+  "image": "https://i.ytimg.com/vi/Vq8yN_n3wHs/hqdefault.jpg",
+  "publishedAt": "2026-12-01T04:46:34.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "youtube:8wLnsi2l0BE",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Copilot Managed Runtime and Your Tenant Boundary",
+  "text": "Where do shared Copilot Code apps run, and where does your data stay? Sharing uses the Copilot Managed Runtime, which provides compute and dedicated storage using a Git repo. Cloud projects reside within your company's Microsoft tenant boundary and respect your organization's…",
+  "url": "https://www.youtube.com/watch?v=8wLnsi2l0BE",
+  "image": "https://i.ytimg.com/vi/8wLnsi2l0BE/hqdefault.jpg",
+  "publishedAt": "2026-12-01T04:00:30.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "Build an AI teammate in Teams: Dev Camp and Guidance Sessions",
+  "text": "Two ways to work with us: code along live from December 9 to 11, or book 30 minutes with a Teams Platform engineer and PM to debug your own agent Most agents start in a one-to-one chat. Moving one into a channel or group chat, where a whole team works, needs extra permissions…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions/",
+  "image": null,
+  "publishedAt": "2026-11-30T22:59:48.000Z",
+  "topics": [
+   "Agents",
+   "Teams"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219",
+  "type": "blog",
+  "sourceId": "tc-m365",
+  "source": "Tech Community: Microsoft 365",
+  "title": "What's new in Work IQ at Ignite 2026: agents that get work done",
+  "text": "Every team has someone who remembers the backstory. They know why a decision was made, and they know who you should talk to. That knowledge is invaluable. It can also bury them in everyone else’s work. Agents have the opposite problem-- not enough context. Frontier models are…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219",
+  "image": null,
+  "publishedAt": "2026-11-30T21:21:30.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
   "id": "youtube:GWMZwz1GF5E",
   "type": "youtube",
   "sourceId": "yt-copilot",
@@ -12,20 +83,6 @@
   "topics": [
    "Copilot",
    "Word"
-  ]
- },
- {
-  "id": "youtube:Vq8yN_n3wHs",
-  "type": "youtube",
-  "sourceId": "yt-community-learning",
-  "source": "Microsoft Community Learning",
-  "title": "Public Sector updates for Copilot | Mondays at Microsoft (Episode 99)",
-  "text": "Public Sector updates for Copilot | Mondays at Microsoft (Episode 99)",
-  "url": "https://www.youtube.com/watch?v=Vq8yN_n3wHs",
-  "image": "https://i.ytimg.com/vi/Vq8yN_n3wHs/hqdefault.jpg",
-  "publishedAt": "2026-11-30T16:07:08.000Z",
-  "topics": [
-   "Copilot"
   ]
  },
  {
@@ -920,20 +977,6 @@
   "publishedAt": "2026-11-18T23:48:42.000Z",
   "topics": [
    "Copilot"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219",
-  "type": "blog",
-  "sourceId": "tc-m365",
-  "source": "Tech Community: Microsoft 365",
-  "title": "What's new in Work IQ at Ignite 2026: agents that get work done",
-  "text": "Every team has someone who remembers the backstory. They know why a decision was made, and they know who you should talk to. That knowledge is invaluable. It can also bury them in everyone else’s work. Agents have the opposite problem-- not enough context. Frontier models are…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219",
-  "image": null,
-  "publishedAt": "2026-11-18T23:16:46.000Z",
-  "topics": [
-   "Agents"
   ]
  },
  {
