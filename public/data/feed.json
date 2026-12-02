@@ -1,5 +1,148 @@
 [
  {
+  "id": "youtube:VaZ7VVesm80",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "ESPC 2026: Attendee Reactions to Jeff Teper's Opening Keynote | Day 1 Highlights",
+  "text": "What had the ESPC 2026 community buzzing after Jeff Teper's opening keynote? We caught up with attendees in Amsterdam to hear their first reactions, biggest takeaways, and what they're most excited about for the future of Microsoft 365 and AI. From Microsoft 365 Copilot and…",
+  "url": "https://www.youtube.com/watch?v=VaZ7VVesm80",
+  "image": "https://i.ytimg.com/vi/VaZ7VVesm80/hqdefault.jpg",
+  "publishedAt": "2026-12-02T08:58:48.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "youtube:uJ2oBB5cDD0",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Agent-Driven Power Apps: Canvas Authoring MCP Server with GitHub Copilot CLI",
+  "text": "📺 This demo shows how the Canvas Authoring MCP Server and GitHub Copilot CLI can help makers update Power Apps directly from Azure DevOps requirements. Yves Habersaat walks through a recruitment-tracking canvas app, retrieves a work item and its acceptance criteria through the…",
+  "url": "https://www.youtube.com/watch?v=uJ2oBB5cDD0",
+  "image": "https://i.ytimg.com/vi/uJ2oBB5cDD0/hqdefault.jpg",
+  "publishedAt": "2026-12-02T08:10:13.000Z",
+  "topics": [
+   "Agents",
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "youtube:uc1S5FRuhHc",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "The agent prepares. You decide. It happens.",
+  "text": "Human in the loop, with real actions, in Microsoft 365 Copilot. The agent prepares every invoice, you check, adjust or reject, and one click makes it happen with Copilot UX components. Get started → https://aka.ms/spfx/copilot #Copilot #Microsoft365 #AI #Agents",
+  "url": "https://www.youtube.com/watch?v=uc1S5FRuhHc",
+  "image": "https://i.ytimg.com/vi/uc1S5FRuhHc/hqdefault.jpg",
+  "publishedAt": "2026-12-02T04:30:30.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:vg3vemB_0i8",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Human-in-the-loop AI agents in Microsoft Copilot | Copilot UX components",
+  "text": "Go beyond text in Microsoft 365 Copilot. With Copilot UX components, agents prepare the work, people make the call, and every decision becomes a real action, with a clear record of who decided. In this video, an agent prepares three invoices for approval (\"Which invoices need my…",
+  "url": "https://www.youtube.com/watch?v=vg3vemB_0i8",
+  "image": "https://i.ytimg.com/vi/vg3vemB_0i8/hqdefault.jpg",
+  "publishedAt": "2026-12-02T04:30:23.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:Yru-Y1DH_ic",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Copilot, Microsoft 365 & Power Platform weekly call – 1st of December, 2026",
+  "text": "📺 Copilot, Microsoft 365 & Power Platform community call on December 1st 2026. Recap on news and updates from Microsoft, followed with demos typically by Microsoft presenters. ✨ Call included three demos: • Sarah Mathurin - Introduction to Knowledge Base for Copilot - Source of…",
+  "url": "https://www.youtube.com/watch?v=Yru-Y1DH_ic",
+  "image": "https://i.ytimg.com/vi/Yru-Y1DH_ic/hqdefault.jpg",
+  "publishedAt": "2026-12-01T22:32:51.000Z",
+  "topics": [
+   "Copilot",
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "youtube:fxikDSFkpGY",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Still stuck with Friday to-dos? Try Autopilot ​",
+  "text": "While Autopilot writes your status updates, you can update your status to “at happy hour.” #MicrosoftCopilot #Copilot #CopilotAutopilot",
+  "url": "https://www.youtube.com/watch?v=fxikDSFkpGY",
+  "image": "https://i.ytimg.com/vi/fxikDSFkpGY/hqdefault.jpg",
+  "publishedAt": "2026-12-01T17:00:26.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "x:2127809955264659784",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "While Autopilot writes your status updates, you can update your status to “at happy hour.”",
+  "url": "https://x.com/MSFTCopilot/status/2127809955264659784",
+  "image": "https://pbs.twimg.com/media/HYd2ZCKXYAA861T.png",
+  "publishedAt": "2026-12-01T17:00:00.000Z",
+  "topics": []
+ },
+ {
+  "id": "youtube:KERTOu4xTzM",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "New High Assurance Account Lifecycle in Microsoft Entra",
+  "text": "Prove the rightful user is behind every critical identity moment, from onboarding and access to sensitive resources through account recovery, with High Assurance credentials in Microsoft Entra. Pair Verified ID, based on a government-issued or company-issued ID, with Face Check…",
+  "url": "https://www.youtube.com/watch?v=KERTOu4xTzM",
+  "image": "https://i.ytimg.com/vi/KERTOu4xTzM/hqdefault.jpg",
+  "publishedAt": "2026-12-01T16:00:02.000Z",
+  "topics": [
+   "Security & Admin"
+  ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "Accelerate SharePoint Embedded development with coding agents",
+  "text": "SharePoint Embedded gives developers API-first document storage and Microsoft 365 collaboration capabilities for custom applications. With the SharePoint Embedded MCP server (preview), which uses the Model Context Protocol (MCP), a coding agent can assist you from idea to…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents/",
+  "image": null,
+  "publishedAt": "2026-12-01T14:00:38.000Z",
+  "topics": [
+   "Agents",
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:i37cKNDiJX8",
+  "type": "youtube",
+  "sourceId": "yt-shane",
+  "source": "Shane Young",
+  "title": "Complete Walkthrough from Idea to Production App.",
+  "text": "I get asked all the time how I’m building things with AI today, so I decided to show you the whole process. I had an idea for a Copilot Adoption Advent calendar for TMC Global, but there was one problem: I didn't want to spend weeks on the code or creating the all artwork needed…",
+  "url": "https://www.youtube.com/watch?v=i37cKNDiJX8",
+  "image": "https://i.ytimg.com/vi/i37cKNDiJX8/hqdefault.jpg",
+  "publishedAt": "2026-12-01T13:30:39.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
   "id": "youtube:Y4pvulITcaM",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -46,8 +189,8 @@
   "type": "blog",
   "sourceId": "m365-dev-blog",
   "source": "Microsoft 365 Developer Blog",
-  "title": "Build an AI teammate in Teams: Dev Camp and Guidance Sessions",
-  "text": "Two ways to work with us: code along live from December 9 to 11, or book 30 minutes with a Teams Platform engineer and PM to debug your own agent Most agents start in a one-to-one chat. Moving one into a channel or group chat, where a whole team works, needs extra permissions…",
+  "title": "Come build an AI teammate for Teams with us this December",
+  "text": "Code along with the Teams Agent Platform team in three live sessions this December, then book time with our engineers whenever you need a hand. This December, we want to build with you. Most agents start in a 1:1 chat, but the real value shows up when your agent joins a channel…",
   "url": "https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions/",
   "image": null,
   "publishedAt": "2026-11-30T22:59:48.000Z",
@@ -71,6 +214,21 @@
   ]
  },
  {
+  "id": "x:2127492942629580803",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "When you have multiple rounds of edits, it’s hard to remember what changed and why.\n\nThat's why CVP @drenakusari tracks changes with Copilot in Word to discover outdated areas in her document and make edits that allow her to complete her final draft without second guessing",
+  "url": "https://x.com/MSFTCopilot/status/2127492942629580803",
+  "image": "https://pbs.twimg.com/media/HYZfjmbXwAAU-Od.png",
+  "publishedAt": "2026-11-30T20:00:19.000Z",
+  "topics": [
+   "Copilot",
+   "Word"
+  ]
+ },
+ {
   "id": "youtube:GWMZwz1GF5E",
   "type": "youtube",
   "sourceId": "yt-copilot",
@@ -83,6 +241,20 @@
   "topics": [
    "Copilot",
    "Word"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-november-2026/ba-p/4576395",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "What’s New in Microsoft Copilot | November 2026",
+  "text": "Welcome to the November 2026 edition of What's New in Microsoft Copilot! Every month, we highlight new features and enhancements to keep Microsoft 365 customers up to date with Copilot features that help your users be more productive and efficient in the apps they use every day.…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-november-2026/ba-p/4576395",
+  "image": null,
+  "publishedAt": "2026-11-30T16:30:00.000Z",
+  "topics": [
+   "Copilot"
   ]
  },
  {
