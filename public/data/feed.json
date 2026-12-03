@@ -1,5 +1,110 @@
 [
  {
+  "id": "youtube:GahJ4l4B9Qk",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Copilot UX components - Manage SharePoint site permissions directly from Copilot",
+  "text": "📺 This demo shows how Copilot UX components can bring SharePoint site permission management directly into Microsoft 365 Copilot. Aimery Thomas introduces SP Permissions Explorer, an SPFx-based component that shows who has access to a site, expands SharePoint groups, filters…",
+  "url": "https://www.youtube.com/watch?v=GahJ4l4B9Qk",
+  "image": "https://i.ytimg.com/vi/GahJ4l4B9Qk/hqdefault.jpg",
+  "publishedAt": "2026-12-03T08:10:17.000Z",
+  "topics": [
+   "Copilot",
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:QJj2ZTf51XA",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "How Autopilot Runs: Agent 365 Identity and Cloud Compute",
+  "text": "Why does Autopilot keep running when you close your laptop? Every Autopilot in Microsoft Copilot is created as an agent with its own identity in Agent 365, plus dedicated cloud compute to run assigned tasks 24/7. It reaches Microsoft 365 apps like Teams, Outlook and OneDrive,…",
+  "url": "https://www.youtube.com/watch?v=QJj2ZTf51XA",
+  "image": "https://i.ytimg.com/vi/QJj2ZTf51XA/hqdefault.jpg",
+  "publishedAt": "2026-12-03T02:30:06.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "Teams",
+   "Outlook",
+   "OneDrive"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-august-september-2026/ba-p/4556438",
+  "type": "blog",
+  "sourceId": "tc-teams",
+  "source": "Tech Community: Teams",
+  "title": "What's New in Microsoft Teams | August - September 2026",
+  "text": "A quick note before we get into it: What's New in Teams is shifting from a monthly to a quarterly rhythm. You'll hear from us next in December, March, and June, and each edition will round up everything announced and released over the full quarter. One post, one fuller view of…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-august-september-2026/ba-p/4556438",
+  "image": null,
+  "publishedAt": "2026-12-02T20:28:37.000Z",
+  "topics": [
+   "Teams"
+  ]
+ },
+ {
+  "id": "youtube:Si3IN8SZa2U",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Microsoft Teams High Assurance Meeting Verification",
+  "text": "How do you know the person on a confidential Microsoft Teams call is real? Meeting organizers set additional verification to High Assurance identity verification, so each attendee signs in with a Microsoft Entra Verified ID and Face Check and scans a QR code before joining,…",
+  "url": "https://www.youtube.com/watch?v=Si3IN8SZa2U",
+  "image": "https://i.ytimg.com/vi/Si3IN8SZa2U/hqdefault.jpg",
+  "publishedAt": "2026-12-02T19:23:18.000Z",
+  "topics": [
+   "Teams",
+   "Security & Admin"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756",
+  "type": "blog",
+  "sourceId": "tc-m365",
+  "source": "Tech Community: Microsoft 365",
+  "title": "Create and edit diagrams with Microsoft Visio Desktop MCP (Preview)",
+  "text": "Today we're announcing the preview of Microsoft Visio Desktop MCP . It lets compatible AI clients, such as GitHub Copilot in Visual Studio Code, help create, read, and update diagrams directly in the Visio desktop app on your Windows PC. Visio Desktop MCP is a local Model…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756",
+  "image": null,
+  "publishedAt": "2026-12-02T17:21:54.000Z",
+  "topics": []
+ },
+ {
+  "id": "youtube:JFhA51k89mk",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Where to Start With Skills in Copilot in PowerPoint​",
+  "text": "Copilot in PowerPoint has saved instructions you can reuse again and again. Try built-in ones like “Review this presentation” or “Interactive slides,” or make custom skills with Copilot to address specific reoccurring tasks. #MicrosoftCopilot #CopilotInPowerPoint",
+  "url": "https://www.youtube.com/watch?v=JFhA51k89mk",
+  "image": "https://i.ytimg.com/vi/JFhA51k89mk/hqdefault.jpg",
+  "publishedAt": "2026-12-02T17:00:01.000Z",
+  "topics": [
+   "Copilot",
+   "PowerPoint"
+  ]
+ },
+ {
+  "id": "youtube:PqrMHz17xoM",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Autopilot in Microsoft Teams: Decision Docs and Meetings",
+  "text": "What does it look like when a whole team works with an AI agent? In a Microsoft Teams thread, Autopilot in Microsoft Copilot flags shipping issues and a purchase order with a 2:00 PM deadline. One @mention, and it finds a time that works for the group, books the meeting once you…",
+  "url": "https://www.youtube.com/watch?v=PqrMHz17xoM",
+  "image": "https://i.ytimg.com/vi/PqrMHz17xoM/hqdefault.jpg",
+  "publishedAt": "2026-12-02T15:00:09.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "Teams"
+  ]
+ },
+ {
   "id": "youtube:VaZ7VVesm80",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -71,6 +176,20 @@
   "topics": [
    "Copilot",
    "Power Platform"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/expanding-the-availability-of-copilot/ba-p/4578077",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Expanding the availability of Copilot",
+  "text": "We've seen the transformative power Microsoft Copilot can have when it's embedded in an organization. More than 90% of the Fortune 500 companies use Copilot, and we want every employee to achieve more with Copilot, regardless of how or where they work. That's why today we're…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/expanding-the-availability-of-copilot/ba-p/4578077",
+  "image": null,
+  "publishedAt": "2026-12-01T19:00:00.000Z",
+  "topics": [
+   "Copilot"
   ]
  },
  {
@@ -6959,20 +7078,6 @@
   "topics": [
    "Copilot",
    "Copilot Studio"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-august-september-2026/ba-p/4556438",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "What's New in Microsoft Teams | August - September 2026",
-  "text": "A quick note before we get into it: What's New in Teams is shifting from a monthly to a quarterly rhythm. You'll hear from us next in December, March, and June, and each edition will round up everything announced and released over the full quarter. One post, one fuller view of…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-august-september-2026/ba-p/4556438",
-  "image": null,
-  "publishedAt": "2026-10-10T00:52:09.000Z",
-  "topics": [
-   "Teams"
   ]
  },
  {
