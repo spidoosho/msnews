@@ -1,5 +1,79 @@
 [
  {
+  "id": "youtube:TodsHcJ6TfY",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Your Agent Fails Silently: Two SPFx Web Parts That Show You Why",
+  "text": "📺 This demo introduces two SPFx web parts that help uncover problems agents may otherwise fail to report. Eliott Margot shows Knowledge Source Health, a SharePoint content pre-flight check that flags potential grounding issues such as unsupported file types, oversized files,…",
+  "url": "https://www.youtube.com/watch?v=TodsHcJ6TfY",
+  "image": "https://i.ytimg.com/vi/TodsHcJ6TfY/hqdefault.jpg",
+  "publishedAt": "2026-12-04T08:10:01.000Z",
+  "topics": [
+   "Agents",
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:_TPnQwieQfE",
+  "type": "youtube",
+  "sourceId": "yt-kevin",
+  "source": "Kevin Stratvert",
+  "title": "How to Use Microsoft Copilot in Outlook – Tutorial for Beginners",
+  "text": "Microsoft Copilot in Outlook is more powerful than ever! In this step-by-step tutorial for beginners, I'll show you how to use Microsoft 365 Copilot in Outlook, including some of the latest AI-powered features. We'll also explore how Microsoft's Work IQ helps Copilot understand…",
+  "url": "https://www.youtube.com/watch?v=_TPnQwieQfE",
+  "image": "https://i.ytimg.com/vi/_TPnQwieQfE/hqdefault.jpg",
+  "publishedAt": "2026-12-04T08:00:18.000Z",
+  "topics": [
+   "Copilot",
+   "Outlook"
+  ]
+ },
+ {
+  "id": "youtube:-MgsvTuoy_o",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Copilot, Microsoft 365 & Power Platform community call – 3rd of December, 2026",
+  "text": "📺 Microsoft 365 & Power Platform Community call on December 3rd, 2026. Recap on news and updates from Microsoft and community projects, followed by demos by the community on the art of possible within Microsoft 365 and Power Platform. ✨ Call included three demos: • Ed Williams​…",
+  "url": "https://www.youtube.com/watch?v=-MgsvTuoy_o",
+  "image": "https://i.ytimg.com/vi/-MgsvTuoy_o/hqdefault.jpg",
+  "publishedAt": "2026-12-04T00:34:35.000Z",
+  "topics": [
+   "Copilot",
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "HTML widgets in Teams: give your agent a canvas, not just a reply",
+  "text": "Most agents still answer in prose. That suits a quick fact, but not the jobs where people need to compare options, test an assumption or act on a result. Those tasks need something people can interact with, not just read. HTML widgets, now in public preview, let your agent build…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/",
+  "image": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/12/agent-message-format-html-widget-design-samples-large-300x146.webp",
+  "publishedAt": "2026-12-03T23:38:43.000Z",
+  "topics": [
+   "Agents",
+   "Teams"
+  ]
+ },
+ {
+  "id": "youtube:4lXlxPbl9r8",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Entra Self-Service Account Recovery With Passkey",
+  "text": "Can users recover a Microsoft Entra account without calling the help desk? After a Face Check confirms their identity, users share their Verified ID, register a new passkey, and sign in without a password, with no support ticket and no opening for help desk social engineering. ▶…",
+  "url": "https://www.youtube.com/watch?v=4lXlxPbl9r8",
+  "image": "https://i.ytimg.com/vi/4lXlxPbl9r8/hqdefault.jpg",
+  "publishedAt": "2026-12-03T15:15:05.000Z",
+  "topics": [
+   "Security & Admin"
+  ]
+ },
+ {
   "id": "youtube:GahJ4l4B9Qk",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -30,20 +104,6 @@
    "Teams",
    "Outlook",
    "OneDrive"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-august-september-2026/ba-p/4556438",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "What's New in Microsoft Teams | August - September 2026",
-  "text": "A quick note before we get into it: What's New in Teams is shifting from a monthly to a quarterly rhythm. You'll hear from us next in December, March, and June, and each edition will round up everything announced and released over the full quarter. One post, one fuller view of…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-august-september-2026/ba-p/4556438",
-  "image": null,
-  "publishedAt": "2026-12-02T20:28:37.000Z",
-  "topics": [
-   "Teams"
   ]
  },
  {
@@ -7078,6 +7138,20 @@
   "topics": [
    "Copilot",
    "Copilot Studio"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-august-september-2026/ba-p/4556438",
+  "type": "blog",
+  "sourceId": "tc-teams",
+  "source": "Tech Community: Teams",
+  "title": "What's New in Microsoft Teams | August - September 2026",
+  "text": "A quick note before we get into it: What's New in Teams is shifting from a monthly to a quarterly rhythm. You'll hear from us next in December, March, and June, and each edition will round up everything announced and released over the full quarter. One post, one fuller view of…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-august-september-2026/ba-p/4556438",
+  "image": null,
+  "publishedAt": "2026-10-10T00:52:09.000Z",
+  "topics": [
+   "Teams"
   ]
  },
  {
