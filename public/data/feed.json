@@ -1,5 +1,34 @@
 [
  {
+  "id": "youtube:DESRjRO3ZNo",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Go Deeper with Viva Engage, Copilot, and Cowork | Webinar Recording",
+  "text": "There's so much beneath the surface in Viva Engage: how employees feel, the questions they keep asking, feedback that can sharpen your next message, and knowledge worth sharing. In this webinar, we dive into how the new Copilot in Engage and Copilot Cowork experiences help…",
+  "url": "https://www.youtube.com/watch?v=DESRjRO3ZNo",
+  "image": "https://i.ytimg.com/vi/DESRjRO3ZNo/hqdefault.jpg",
+  "publishedAt": "2026-12-04T21:13:26.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
+  ]
+ },
+ {
+  "id": "youtube:u0AHf4fKhaA",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "AI for Communicators: From Insights to Action with Cowork & Viva Engage | First Fridays, Dec 2026",
+  "text": "AI for Communicators: From Insights to Action with Cowork & Viva Engage | First Fridays, Dec 2026 How do comms teams go from \"How did this land?\" to \"How will this land?\" Lindsay Powers Tiernan shows how Microsoft's comms team turned repeat work into reusable AI skills. Examples…",
+  "url": "https://www.youtube.com/watch?v=u0AHf4fKhaA",
+  "image": "https://i.ytimg.com/vi/u0AHf4fKhaA/hqdefault.jpg",
+  "publishedAt": "2026-12-04T19:42:51.000Z",
+  "topics": [
+   "Cowork"
+  ]
+ },
+ {
   "id": "youtube:7iWS9wnLfk4",
   "type": "youtube",
   "sourceId": "yt-copilot",
