@@ -1,5 +1,20 @@
 [
  {
+  "id": "youtube:0JDfG4maep0",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "How to use Teams Client capabilities with the Agents SDK using the new Teams extension",
+  "text": "📺 This demo shows how the Teams extension for the Microsoft 365 Agents SDK brings Teams-specific capabilities into multi-channel agents. Tracy Boehrer demonstrates a Teams message extension with type-ahead search, query and selection handlers, adaptive card responses, and link…",
+  "url": "https://www.youtube.com/watch?v=0JDfG4maep0",
+  "image": "https://i.ytimg.com/vi/0JDfG4maep0/hqdefault.jpg",
+  "publishedAt": "2026-12-05T08:10:21.000Z",
+  "topics": [
+   "Agents",
+   "Teams"
+  ]
+ },
+ {
   "id": "youtube:DESRjRO3ZNo",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -93,7 +108,7 @@
   "type": "youtube",
   "sourceId": "yt-kevin",
   "source": "Kevin Stratvert",
-  "title": "How to Use Microsoft Copilot in Outlook – Tutorial for Beginners",
+  "title": "Microsoft Copilot in Outlook Just Got a Major Upgrade",
   "text": "Microsoft Copilot in Outlook is more powerful than ever! In this step-by-step tutorial for beginners, I'll show you how to use Microsoft 365 Copilot in Outlook, including some of the latest AI-powered features. We'll also explore how Microsoft's Work IQ helps Copilot understand…",
   "url": "https://www.youtube.com/watch?v=_TPnQwieQfE",
   "image": "https://i.ytimg.com/vi/_TPnQwieQfE/hqdefault.jpg",
