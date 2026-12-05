@@ -1,5 +1,33 @@
 [
  {
+  "id": "youtube:oLn1XMhZ5CM",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Microsoft Entra Account Recovery With Government ID",
+  "text": "How do you recover a Microsoft Entra account after losing your phone? From any app that uses an Entra account, users choose to sign in another way, then capture the front and back of a driver's license through verification partner IDEMIA so their face can be compared with the…",
+  "url": "https://www.youtube.com/watch?v=oLn1XMhZ5CM",
+  "image": "https://i.ytimg.com/vi/oLn1XMhZ5CM/hqdefault.jpg",
+  "publishedAt": "2026-12-05T16:45:03.000Z",
+  "topics": [
+   "Security & Admin"
+  ]
+ },
+ {
+  "id": "youtube:rDE_cM70d1A",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Audit High Assurance Sign-Ins in Microsoft Entra",
+  "text": "Does token issuance prove the requester was who they said they were? Not on its own. When a High Assurance credential is used, admins trace each verification step, including the verification provider and its results, to prove the chain of trust. Every High Assurance sign-in is…",
+  "url": "https://www.youtube.com/watch?v=rDE_cM70d1A",
+  "image": "https://i.ytimg.com/vi/rDE_cM70d1A/hqdefault.jpg",
+  "publishedAt": "2026-12-05T16:00:34.000Z",
+  "topics": [
+   "Security & Admin"
+  ]
+ },
+ {
   "id": "youtube:0JDfG4maep0",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -30,6 +58,20 @@
   ]
  },
  {
+  "id": "x:2128949965774884868",
+  "type": "x",
+  "sourceId": "x-microsoft",
+  "source": "@Microsoft",
+  "title": null,
+  "text": "daa International in Dublin is using Microsoft Copilot to turn decades of expertise into smarter airport designs — accelerating complex planning while improving passenger journeys before construction even begins. msft.it/6004xuRMq",
+  "url": "https://x.com/Microsoft/status/2128949965774884868",
+  "image": "https://pbs.twimg.com/media/HYrmIahWoAAx9kH.jpg",
+  "publishedAt": "2026-12-04T20:30:00.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
   "id": "youtube:u0AHf4fKhaA",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -41,6 +83,21 @@
   "publishedAt": "2026-12-04T19:42:51.000Z",
   "topics": [
    "Cowork"
+  ]
+ },
+ {
+  "id": "x:2128912310735360467",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "Let Copilot in Word review your draft. Then, make it your own.\n\nCVP @drenakusari shows us how to use Copilot in Word to better improve the content, structure, and clarity of a document without changing your voice or the intentions behind your writing.",
+  "url": "https://x.com/MSFTCopilot/status/2128912310735360467",
+  "image": "https://pbs.twimg.com/media/HYtqdsPXwAEX0zj.png",
+  "publishedAt": "2026-12-04T18:00:22.000Z",
+  "topics": [
+   "Copilot",
+   "Word"
   ]
  },
  {
@@ -1709,24 +1766,6 @@
   "topics": []
  },
  {
-  "id": "x:2122751940035772480",
-  "type": "x",
-  "sourceId": "x-msftcopilot",
-  "source": "@MSFTCopilot",
-  "title": null,
-  "text": "Reposted @sumit_c: At @Microsoft Ignite, we’re sharing our next chapter, as Office and @MSFTCopilot evolve from a set of applications into a human-led, agentic system of work.\n\nWe’re making Word, Excel, PowerPoint, and Outlook more intelligent and introducing three new experiences: Today, Pages,",
-  "url": "https://x.com/sumit_c/status/2122751940035772480",
-  "image": "https://pbs.twimg.com/amplify_video_thumb/2122746567082061824/img/9s1kUog_vqh0csPF.jpg",
-  "publishedAt": "2026-11-18T01:14:08.000Z",
-  "topics": [
-   "Copilot",
-   "Outlook",
-   "Excel",
-   "Word",
-   "PowerPoint"
-  ]
- },
- {
   "id": "x:2122800609288188041",
   "type": "x",
   "sourceId": "x-microsoft",
@@ -1824,6 +1863,24 @@
   "image": null,
   "publishedAt": "2026-11-17T23:19:10.000Z",
   "topics": []
+ },
+ {
+  "id": "x:2122751940035772480",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "Reposted @sumit_c: At @Microsoft Ignite, we’re sharing our next chapter, as Office and @MSFTCopilot evolve from a set of applications into a human-led, agentic system of work.\n\nWe’re making Word, Excel, PowerPoint, and Outlook more intelligent and introducing three new experiences: Today, Pages,",
+  "url": "https://x.com/sumit_c/status/2122751940035772480",
+  "image": "https://pbs.twimg.com/amplify_video_thumb/2122746567082061824/img/9s1kUog_vqh0csPF.jpg",
+  "publishedAt": "2026-11-17T23:17:14.000Z",
+  "topics": [
+   "Copilot",
+   "Outlook",
+   "Excel",
+   "Word",
+   "PowerPoint"
+  ]
  },
  {
   "id": "blog:https://devblogs.microsoft.com/microsoft365dev/introducing-the-starter-pack-for-work-iq",
