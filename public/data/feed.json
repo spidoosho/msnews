@@ -1,5 +1,19 @@
 [
  {
+  "id": "youtube:4Ki4jIB-z7w",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "How to configure Administrative units in M365 (Standard & Restricted Management Admin unit creation)",
+  "text": "📺 Learn how to configure Administrative Units in Microsoft 365 and Microsoft Entra ID to delegate administration without assigning tenant-wide privileges. Iberedem Bassey explains standard and restricted management Administrative Units, then demonstrates creating units in the…",
+  "url": "https://www.youtube.com/watch?v=4Ki4jIB-z7w",
+  "image": "https://i.ytimg.com/vi/4Ki4jIB-z7w/hqdefault.jpg",
+  "publishedAt": "2026-12-06T08:10:18.000Z",
+  "topics": [
+   "Security & Admin"
+  ]
+ },
+ {
   "id": "youtube:oLn1XMhZ5CM",
   "type": "youtube",
   "sourceId": "yt-mechanics",
@@ -8893,22 +8907,6 @@
   "publishedAt": "2026-06-10T15:00:00.000Z",
   "topics": [
    "Teams"
-  ]
- },
- {
-  "id": "x:2064350560736649244",
-  "type": "x",
-  "sourceId": "x-powerplat",
-  "source": "@MSPowerPlat",
-  "title": null,
-  "text": "We heard your feedback. We got to work. Now we're better than ever. Meet the new Copilot Studio: rebuilt with a modern AI core and revamped authoring experience that help both agents and workflows deliver more reliable, higher quality results. \n\nRead the article to learn what’s",
-  "url": "https://x.com/MSPowerPlat/status/2064350560736649244",
-  "image": "https://pbs.twimg.com/media/HKYL5MOWMAATOw_.jpg",
-  "publishedAt": "2026-06-09T14:15:02.000Z",
-  "topics": [
-   "Copilot",
-   "Copilot Studio",
-   "Agents"
   ]
  }
 ]
