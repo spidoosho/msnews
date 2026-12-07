@@ -1,5 +1,63 @@
 [
  {
+  "id": "youtube:GGCNaC4unLU",
+  "type": "youtube",
+  "sourceId": "yt-shane",
+  "source": "Shane Young",
+  "title": "Turn Your Model-Driven App into a Copilot Agent in Just a Few Clicks",
+  "text": "Did you know you can take an existing Model-Driven App and turn it into a Copilot agent in just a few clicks? I kept putting this one off because I assumed it was going to be complicated. Turns out, it’s actually pretty easy. In this video, I walk through the whole process,…",
+  "url": "https://www.youtube.com/watch?v=GGCNaC4unLU",
+  "image": "https://i.ytimg.com/vi/GGCNaC4unLU/hqdefault.jpg",
+  "publishedAt": "2026-12-07T13:30:06.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:Jj9SiXSqbJc",
+  "type": "youtube",
+  "sourceId": "yt-reza",
+  "source": "Reza Dorrani",
+  "title": "How to Upload Files with Power Apps Modern Attachments Control",
+  "text": "You don't need Power Automate to save files from Power Apps to SharePoint anymore. Here's the new modern attachments control uploading straight into a document library. The modern Attachments control in Power Apps is now generally available. In this video I show every way to use…",
+  "url": "https://www.youtube.com/watch?v=Jj9SiXSqbJc",
+  "image": "https://i.ytimg.com/vi/Jj9SiXSqbJc/hqdefault.jpg",
+  "publishedAt": "2026-12-07T13:00:04.000Z",
+  "topics": [
+   "SharePoint",
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "youtube:PxXEfwIa73Y",
+  "type": "youtube",
+  "sourceId": "yt-lisa",
+  "source": "Lisa Crosbie",
+  "title": "How I Actually Use Copilot to Do Real Work",
+  "text": "I got a question on my recent Ignite video asking whether Copilot wrote the summary. The answer is no, but I absolutely used Copilot to help me create it. So in this video I'm showing you exactly what that looked like. I'll take you through my real workflow, from watching the…",
+  "url": "https://www.youtube.com/watch?v=PxXEfwIa73Y",
+  "image": "https://i.ytimg.com/vi/PxXEfwIa73Y/hqdefault.jpg",
+  "publishedAt": "2026-12-07T10:13:34.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "youtube:92A-Cih6d8E",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Mind Reading 101: Use Microsoft Clarity to see behavior analytics of your SharePoint users",
+  "text": "📺 How do you find out where users struggle in SharePoint and other Microsoft 365 applications? Asif Rehmani demonstrates Microsoft Clarity for understanding real behavior beyond license and usage counts. See click heatmaps, scroll-depth analysis, session recordings, rage…",
+  "url": "https://www.youtube.com/watch?v=92A-Cih6d8E",
+  "image": "https://i.ytimg.com/vi/92A-Cih6d8E/hqdefault.jpg",
+  "publishedAt": "2026-12-07T08:10:11.000Z",
+  "topics": [
+   "SharePoint"
+  ]
+ },
+ {
   "id": "youtube:4Ki4jIB-z7w",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -8893,20 +8951,6 @@
    "Copilot",
    "Copilot Studio",
    "Agents"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/making-microsoft-teams-more-responsive-reliable-and-ready-for/ba-p/4526527",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "Making Microsoft Teams more responsive, reliable, and ready for work",
-  "text": "By: Ihor Lukyanenko, Sachin Jain, Kappa Ramlal, Abdul Rahim Charif, and Shangwei Fang Every day, hundreds of millions of people depend on Microsoft Teams to connect with colleagues, share ideas, make decisions, and move work forward. Whether they are jumping into a quick chat…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/making-microsoft-teams-more-responsive-reliable-and-ready-for/ba-p/4526527",
-  "image": null,
-  "publishedAt": "2026-06-10T15:00:00.000Z",
-  "topics": [
-   "Teams"
   ]
  }
 ]
