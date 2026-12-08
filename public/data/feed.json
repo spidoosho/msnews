@@ -1,5 +1,75 @@
 [
  {
+  "id": "youtube:r1A380ru_i4",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "How marketing teams use Copilot Cowork in their workflow",
+  "text": "As a Product Marketing Manager, Rajiv uses Copilot Cowork to turn data into marketing campaigns that help grow the business. How will you use Cowork in your workflow? Learn more: https://msft.it/6051xTaFd #MicrosoftCopilot #CopilotCowork",
+  "url": "https://www.youtube.com/watch?v=r1A380ru_i4",
+  "image": "https://i.ytimg.com/vi/r1A380ru_i4/hqdefault.jpg",
+  "publishedAt": "2026-12-08T18:26:02.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
+  ]
+ },
+ {
+  "id": "youtube:xBCxDEcCxH0",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Find and Secure Local Agents with Microsoft Agent 365",
+  "text": "Bring the AI agents that run locally on your endpoints under the same identity, policy and security controls you already use. See every local agent on your managed devices with Agent 365, isolate its execution in Microsoft Execution Containers on Windows 11, and define read,…",
+  "url": "https://www.youtube.com/watch?v=xBCxDEcCxH0",
+  "image": "https://i.ytimg.com/vi/xBCxDEcCxH0/hqdefault.jpg",
+  "publishedAt": "2026-12-08T16:00:12.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/secure-by-design-keep-your-data-in-your-tenant-with-sharepoint-embedded",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "Secure by design: Keep your data in your tenant with SharePoint Embedded – Part 1",
+  "text": "When a software vendor (ISV) tells you their application “stores documents in SharePoint Embedded,” the first questions from a security team are predictable. Where does our data live? Can the ISV see it? Could another one of the ISV’s customers reach it? What are we consenting…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-keep-your-data-in-your-tenant-with-sharepoint-embedded/",
+  "image": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/12/CreateContainerType.webp",
+  "publishedAt": "2026-12-08T14:00:48.000Z",
+  "topics": [
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "blog:https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+  "type": "blog",
+  "sourceId": "ms-official-blog",
+  "source": "Official Microsoft Blog",
+  "title": "AI safety can’t wait—We need bold action now to protect the public",
+  "text": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving…",
+  "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+  "image": "https://blogs.microsoft.com/wp-content/uploads/2026/12/OMB-AI-Safety-Framework-Inline-Image-1.png",
+  "publishedAt": "2026-12-08T12:00:02.000Z",
+  "topics": []
+ },
+ {
+  "id": "youtube:z6MoPsaH5zI",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Building UX for Copilot – Modernizing Customer Resolution process",
+  "text": "📺 What if a customer support agent could do more than return a wall of text? Vesa Juvonen demonstrates how Copilot UX components bring interactive business experiences directly into Microsoft 365 Copilot. Using the open-source Zava Customer Resolution scenario, he shows how 22…",
+  "url": "https://www.youtube.com/watch?v=z6MoPsaH5zI",
+  "image": "https://i.ytimg.com/vi/z6MoPsaH5zI/hqdefault.jpg",
+  "publishedAt": "2026-12-08T08:10:03.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
   "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/copilot-that-understands-your-organization-introducing-people/ba-p/4573356",
   "type": "blog",
   "sourceId": "tc-copilot",
@@ -25,22 +95,6 @@
   "publishedAt": "2026-12-07T19:28:30.000Z",
   "topics": [
    "Copilot"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "What's New in Microsoft Teams | October - December 2026",
-  "text": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
-  "image": null,
-  "publishedAt": "2026-12-07T18:13:24.000Z",
-  "topics": [
-   "Copilot",
-   "Agents",
-   "Teams"
   ]
  },
  {
@@ -214,6 +268,22 @@
   "topics": [
    "Copilot",
    "Word"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+  "type": "blog",
+  "sourceId": "tc-teams",
+  "source": "Tech Community: Teams",
+  "title": "What's New in Microsoft Teams | October - December 2026",
+  "text": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+  "image": null,
+  "publishedAt": "2026-12-04T17:20:46.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "Teams"
   ]
  },
  {
@@ -8920,51 +8990,6 @@
   "publishedAt": "2026-06-12T15:00:00.000Z",
   "topics": [
    "Teams"
-  ]
- },
- {
-  "id": "x:2065139505800122584",
-  "type": "x",
-  "sourceId": "x-powerplat",
-  "source": "@MSPowerPlat",
-  "title": null,
-  "text": "New in Power Platform, June 2026:\n\n- Closed-loop learning for enterprise agents (Power Apps MCP server)\n- Advanced connector policies, now GA\n- Run a Power App from a desktop flow (preview)\n\nSee the full roundup: msft.it/6010v95HA",
-  "url": "https://x.com/MSPowerPlat/status/2065139505800122584",
-  "image": "https://pbs.twimg.com/media/HKjZb7nXYAAblWs.jpg",
-  "publishedAt": "2026-06-11T18:30:01.000Z",
-  "topics": [
-   "Agents",
-   "Power Platform"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-365-blog/putting-file-level-archiving-into-practice-with-microsoft-365/ba-p/4526459",
-  "type": "blog",
-  "sourceId": "tc-m365",
-  "source": "Tech Community: Microsoft 365",
-  "title": "Putting file-level archiving into practice with Microsoft 365 Archive and Syskit Point",
-  "text": "Most Microsoft SharePoint sites don't go quiet all at once. They stay active, new files added, documents edited, teams collaborating, while years of completed projects, superseded drafts, and old reports accumulate quietly in the background. The site looks healthy. But when…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/putting-file-level-archiving-into-practice-with-microsoft-365/ba-p/4526459",
-  "image": null,
-  "publishedAt": "2026-06-11T17:50:00.000Z",
-  "topics": [
-   "SharePoint"
-  ]
- },
- {
-  "id": "blog:https://www.microsoft.com/en-us/copilot/blog/copilot-studio/who-evaluates-the-evaluators-the-data-science-behind-agent-evals",
-  "type": "blog",
-  "sourceId": "ms-copilot-studio-blog",
-  "source": "Copilot Studio Blog",
-  "title": "Who evaluates the evaluators? The data science behind agent evals",
-  "text": "An inside look at the data science and evaluation systems helping teams improve agent quality at scale in Copilot Studio. The post Who evaluates the evaluators? The data science behind agent evals appeared first on Microsoft Copilot Blog .",
-  "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/who-evaluates-the-evaluators-the-data-science-behind-agent-evals/",
-  "image": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2024/08/THE-QUALITY-QUESTION-1920px-1024x412.webp",
-  "publishedAt": "2026-06-11T16:00:00.000Z",
-  "topics": [
-   "Copilot",
-   "Copilot Studio",
-   "Agents"
   ]
  }
 ]
