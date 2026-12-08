@@ -1,5 +1,49 @@
 [
  {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/copilot-that-understands-your-organization-introducing-people/ba-p/4573356",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Copilot that understands your organization: Introducing people and org context in Work IQ",
+  "text": "Every organization runs on its people—who they are, how teams are structured, what skills they bring, and how work flows between them. Yet when people ask AI about their organization, the answers can fall short when relying on generic knowledge or an incomplete view from limited…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/copilot-that-understands-your-organization-introducing-people/ba-p/4573356",
+  "image": null,
+  "publishedAt": "2026-12-07T22:16:12.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "x:2130021653270999330",
+  "type": "x",
+  "sourceId": "x-microsoft",
+  "source": "@Microsoft",
+  "title": null,
+  "text": "Every stat tells part of the story. @MSFTCopilot in @msexcel helps uncover insights from decades of player data for the @premierleague Hall of Fame. msft.it/6009xT8BN",
+  "url": "https://x.com/Microsoft/status/2130021653270999330",
+  "image": "https://pbs.twimg.com/media/HY9RX72XYAAUeMW.png",
+  "publishedAt": "2026-12-07T19:28:30.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+  "type": "blog",
+  "sourceId": "tc-teams",
+  "source": "Tech Community: Teams",
+  "title": "What's New in Microsoft Teams | October - December 2026",
+  "text": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+  "image": null,
+  "publishedAt": "2026-12-07T18:13:24.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "Teams"
+  ]
+ },
+ {
   "id": "youtube:GGCNaC4unLU",
   "type": "youtube",
   "sourceId": "yt-shane",
@@ -170,22 +214,6 @@
   "topics": [
    "Copilot",
    "Word"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "What's New in Microsoft Teams | October - December 2026",
-  "text": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
-  "image": null,
-  "publishedAt": "2026-12-04T17:20:46.000Z",
-  "topics": [
-   "Copilot",
-   "Agents",
-   "Teams"
   ]
  },
  {
@@ -2287,20 +2315,6 @@
   "topics": [
    "Copilot",
    "SharePoint"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/copilot-that-understands-your-organization-introducing-people/ba-p/4573356",
-  "type": "blog",
-  "sourceId": "tc-copilot",
-  "source": "Tech Community: Copilot",
-  "title": "Copilot that understands your organization: Introducing people and org context in Work IQ",
-  "text": "Every organization runs on its people—who they are, how teams are structured, what skills they bring, and how work flows between them. Yet when people ask AI about their organization, the answers can fall short when relying on generic knowledge or an incomplete view from limited…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/copilot-that-understands-your-organization-introducing-people/ba-p/4573356",
-  "image": null,
-  "publishedAt": "2026-11-17T17:17:11.000Z",
-  "topics": [
-   "Copilot"
   ]
  },
  {
