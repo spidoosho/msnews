@@ -1,5 +1,77 @@
 [
  {
+  "id": "youtube:DiwIFpK8hnE",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Your React components, native in Microsoft Copilot | Copilot UX components",
+  "text": "Go beyond text in Microsoft 365 Copilot with the web stack you already know. Copilot UX components let you build for the Copilot canvas with React, TypeScript and the libraries you already use, for real, interactive UX when a card isn't enough. In this video, \"Plan next week's…",
+  "url": "https://www.youtube.com/watch?v=DiwIFpK8hnE",
+  "image": "https://i.ytimg.com/vi/DiwIFpK8hnE/hqdefault.jpg",
+  "publishedAt": "2026-12-09T04:30:09.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "youtube:od4fTW_qDkE",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Your React components, live in Copilot",
+  "text": "Go beyond text in Microsoft 365 Copilot with the web stack you know. Build real, interactive UX with React, TypeScript and your favorite libraries, right in the Copilot canvas, with Copilot UX components. Get started → https://aka.ms/spfx/copilot #Copilot #Microsoft365 #React…",
+  "url": "https://www.youtube.com/watch?v=od4fTW_qDkE",
+  "image": "https://i.ytimg.com/vi/od4fTW_qDkE/hqdefault.jpg",
+  "publishedAt": "2026-12-09T04:30:07.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "youtube:8HrWRmJ7g88",
+  "type": "youtube",
+  "sourceId": "yt-reza",
+  "source": "Reza Dorrani",
+  "title": "NEW Facet control in Power Apps - Modern Filtering experience",
+  "text": "Learn how to build modern, interactive filtering experiences in Power Apps with multiple filters — without writing complex Filter() formulas! The NEW Facet control (Preview) in Power Apps makes it easy to create a complete filter panel that allows users to apply multiple filters…",
+  "url": "https://www.youtube.com/watch?v=8HrWRmJ7g88",
+  "image": "https://i.ytimg.com/vi/8HrWRmJ7g88/hqdefault.jpg",
+  "publishedAt": "2026-12-09T01:38:08.000Z",
+  "topics": [
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "youtube:SZievYQa1Jk",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Copilot, Microsoft 365 & Power Platform weekly call – 8th of December, 2026",
+  "text": "📺 Copilot, Microsoft 365 & Power Platform community call on December 8th, 2026. Recap on news and updates from Microsoft, followed with demos typically by Microsoft presenters. ✨ Call included three demos: • James Eccles - Manage Content, Permissions, and Metadata in VS Code as…",
+  "url": "https://www.youtube.com/watch?v=SZievYQa1Jk",
+  "image": "https://i.ytimg.com/vi/SZievYQa1Jk/hqdefault.jpg",
+  "publishedAt": "2026-12-09T00:31:36.000Z",
+  "topics": [
+   "Copilot",
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "youtube:8DaJDCtE2OE",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Create successful marketing briefs with Copilot Cowork​",
+  "text": "From prepping weekly reviews to building launch plans and campaign briefs—this is how Copilot Cowork can enhance your marketing workflows. Stay tuned for more. #MicrosoftCopilot #CopilotCowork",
+  "url": "https://www.youtube.com/watch?v=8DaJDCtE2OE",
+  "image": "https://i.ytimg.com/vi/8DaJDCtE2OE/hqdefault.jpg",
+  "publishedAt": "2026-12-08T21:00:25.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
+  ]
+ },
+ {
   "id": "youtube:r1A380ru_i4",
   "type": "youtube",
   "sourceId": "yt-copilot",
@@ -9,6 +81,21 @@
   "url": "https://www.youtube.com/watch?v=r1A380ru_i4",
   "image": "https://i.ytimg.com/vi/r1A380ru_i4/hqdefault.jpg",
   "publishedAt": "2026-12-08T18:26:02.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/extend-copilot-with-the-expertise-and-systems-your-business/ba-p/4580082",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Extend Copilot with the expertise and systems your business already runs on",
+  "text": "At Microsoft Ignite last month, we shared how Copilot is expanding with Home, Cowork, Code, Autopilot, and new plugins for functional teams. The most valuable AI at work is grounded in the context of your work, and as organizations become Frontier Firms, where people and AI…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/extend-copilot-with-the-expertise-and-systems-your-business/ba-p/4580082",
+  "image": null,
+  "publishedAt": "2026-12-08T17:00:00.000Z",
   "topics": [
    "Copilot",
    "Cowork"
@@ -26,6 +113,21 @@
   "publishedAt": "2026-12-08T16:00:12.000Z",
   "topics": [
    "Agents"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates",
+  "text": "Every conversation about AI adoption eventually becomes a conversation about trust. Leaders already know Copilot is useful. They want to know whether they can turn it on broadly without losing control of their data. Microsoft Copilot is built on trust, through our commitments…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096",
+  "image": null,
+  "publishedAt": "2026-12-08T16:00:00.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
   ]
  },
  {
@@ -95,6 +197,22 @@
   "publishedAt": "2026-12-07T19:28:30.000Z",
   "topics": [
    "Copilot"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+  "type": "blog",
+  "sourceId": "tc-teams",
+  "source": "Tech Community: Teams",
+  "title": "What's New in Microsoft Teams | October - December 2026",
+  "text": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+  "image": null,
+  "publishedAt": "2026-12-07T18:13:24.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "Teams"
   ]
  },
  {
@@ -268,22 +386,6 @@
   "topics": [
    "Copilot",
    "Word"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "What's New in Microsoft Teams | October - December 2026",
-  "text": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
-  "image": null,
-  "publishedAt": "2026-12-04T17:20:46.000Z",
-  "topics": [
-   "Copilot",
-   "Agents",
-   "Teams"
   ]
  },
  {
