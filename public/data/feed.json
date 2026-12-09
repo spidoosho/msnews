@@ -1,5 +1,35 @@
 [
  {
+  "id": "youtube:9Rc-DNRnGPU",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "The AI-Powered Enterprise: Jeff Teper Keynote | ESPC 2026 Amsterdam",
+  "text": "Jeff Teper, Executive Vice President of Microsoft Apps & Agents, opened ESPC 2026 in Amsterdam with \"The AI-Powered Enterprise.\" Jeff argues that the biggest gains from AI go beyond a single app or personal productivity. They come when organizations bring people, knowledge,…",
+  "url": "https://www.youtube.com/watch?v=9Rc-DNRnGPU",
+  "image": "https://i.ytimg.com/vi/9Rc-DNRnGPU/hqdefault.jpg",
+  "publishedAt": "2026-12-09T18:53:32.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:0pXzj-uN6Fw",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Latest AI authoring features in SharePoint",
+  "text": "📺 See the latest AI-assisted SharePoint page authoring features in action! Sara Cummings demonstrates creating SharePoint pages from Microsoft 365 Copilot Chat using existing documents, then editing pages directly in the SharePoint canvas with Copilot. The demo covers selecting…",
+  "url": "https://www.youtube.com/watch?v=0pXzj-uN6Fw",
+  "image": "https://i.ytimg.com/vi/0pXzj-uN6Fw/hqdefault.jpg",
+  "publishedAt": "2026-12-09T08:10:25.000Z",
+  "topics": [
+   "Copilot",
+   "Copilot Chat",
+   "SharePoint"
+  ]
+ },
+ {
   "id": "youtube:DiwIFpK8hnE",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -437,7 +467,7 @@
   "type": "youtube",
   "sourceId": "yt-kevin",
   "source": "Kevin Stratvert",
-  "title": "Microsoft Copilot in Outlook Just Got a Major Upgrade",
+  "title": "How to Use Microsoft Copilot in Outlook – Tutorial for Beginners",
   "text": "Microsoft Copilot in Outlook is more powerful than ever! In this step-by-step tutorial for beginners, I'll show you how to use Microsoft 365 Copilot in Outlook, including some of the latest AI-powered features. We'll also explore how Microsoft's Work IQ helps Copilot understand…",
   "url": "https://www.youtube.com/watch?v=_TPnQwieQfE",
   "image": "https://i.ytimg.com/vi/_TPnQwieQfE/hqdefault.jpg",
@@ -475,6 +505,21 @@
   "topics": [
    "Agents",
    "Teams"
+  ]
+ },
+ {
+  "id": "youtube:g0lOblQRn90",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Work like an Excel pro (even if you're not) | Copilot in Excel",
+  "text": "Copilot in Excel helps you clean up messy spreadsheets, find insights, and build charts, so you look like a pro (even if you're not). Copilot in Excel can help you turn your ideas into formulas, dynamic spreadsheets, and clear insights. Learn more: https://msft.it/6052xJjX6…",
+  "url": "https://www.youtube.com/watch?v=g0lOblQRn90",
+  "image": "https://i.ytimg.com/vi/g0lOblQRn90/hqdefault.jpg",
+  "publishedAt": "2026-12-03T17:00:23.000Z",
+  "topics": [
+   "Copilot",
+   "Excel"
   ]
  },
  {
@@ -9062,36 +9107,6 @@
    "Copilot",
    "Cowork",
    "Agents"
-  ]
- },
- {
-  "id": "x:2064796023843627052",
-  "type": "x",
-  "sourceId": "x-powerplat",
-  "source": "@MSPowerPlat",
-  "title": null,
-  "text": "Reposted @jeffteper: Major new Copilot Studio release! New UX, orchestrator, RAG, skills, workflows and more lets you build and govern better agents across models faster and cheaper.\n\ntechcommunity.microsoft.com/blog/copilot-s…",
-  "url": "https://x.com/jeffteper/status/2064796023843627052",
-  "image": null,
-  "publishedAt": "2026-06-12T16:24:17.000Z",
-  "topics": [
-   "Copilot",
-   "Copilot Studio",
-   "Agents"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/workplace-presence-made-effortless-workplace-check-in-via-wi-fi/ba-p/4523386",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "Workplace presence, made effortless: Workplace check-in via Wi-Fi for Microsoft Places and Teams",
-  "text": "We’re introducing workplace check-in via Wi-Fi for Microsoft Places and Teams, designed to help employees coordinate in-person work by keeping their workplace location up to date when they’re in the office. This capability builds on existing Microsoft 365 presence signals like…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/workplace-presence-made-effortless-workplace-check-in-via-wi-fi/ba-p/4523386",
-  "image": null,
-  "publishedAt": "2026-06-12T15:00:00.000Z",
-  "topics": [
-   "Teams"
   ]
  }
 ]
