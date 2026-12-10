@@ -1,5 +1,75 @@
 [
  {
+  "id": "youtube:MJ5ZtCRegmg",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Building multi-channel Agents with Teams SDK and the new Agents SDK extension",
+  "text": "📺 Build multi-channel agents from an existing Teams SDK application without rewriting its core logic! Ricky Castaneda explores the Microsoft 365 extension introduced with Teams SDK 2.1, showing how the Teams SDK and Microsoft 365 Agents SDK work together. Teams-specific…",
+  "url": "https://www.youtube.com/watch?v=MJ5ZtCRegmg",
+  "image": "https://i.ytimg.com/vi/MJ5ZtCRegmg/hqdefault.jpg",
+  "publishedAt": "2026-12-10T08:10:11.000Z",
+  "topics": [
+   "Agents",
+   "Teams"
+  ]
+ },
+ {
+  "id": "youtube:C2mYexqluao",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "AI Agent Prompt Injection, Caught Live",
+  "text": "What happens when an AI agent gets a malicious instruction? In Claude Desktop, a local agent rated low risk creates a new Microsoft Entra security group. Add one malicious line to the next prompt and the request is blocked — and the agent's risk is elevated to Medium on the back…",
+  "url": "https://www.youtube.com/watch?v=C2mYexqluao",
+  "image": "https://i.ytimg.com/vi/C2mYexqluao/hqdefault.jpg",
+  "publishedAt": "2026-12-10T03:30:01.000Z",
+  "topics": [
+   "Agents",
+   "Security & Admin"
+  ]
+ },
+ {
+  "id": "youtube:RUnmuAvYsqM",
+  "type": "youtube",
+  "sourceId": "yt-kevin",
+  "source": "Kevin Stratvert",
+  "title": "How to Use Nano Banana 3",
+  "text": "Learn how to use Nano Banana 3 in Google Gemini to create and edit images step by step. We'll turn a prompt into a cookie poster, select and recolor individual objects, change text, remove an object, and create a transparent image for PowerPoint. You'll also learn how to save a…",
+  "url": "https://www.youtube.com/watch?v=RUnmuAvYsqM",
+  "image": "https://i.ytimg.com/vi/RUnmuAvYsqM/hqdefault.jpg",
+  "publishedAt": "2026-12-10T00:46:34.000Z",
+  "topics": [
+   "PowerPoint"
+  ]
+ },
+ {
+  "id": "youtube:engnmA762M8",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "ESPC 2026 Event Recap",
+  "text": "What does a week of ESPC 2026 look like in 90 seconds? From the opening keynote stage to packed breakout sessions, hallway conversations and the Community Lounge, ESPC 2026 brought the Microsoft 365 community together in Amsterdam to learn, connect and look ahead at what's next…",
+  "url": "https://www.youtube.com/watch?v=engnmA762M8",
+  "image": "https://i.ytimg.com/vi/engnmA762M8/hqdefault.jpg",
+  "publishedAt": "2026-12-09T22:53:53.000Z",
+  "topics": []
+ },
+ {
+  "id": "youtube:34Zmlax1kIw",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "How to access Copilot",
+  "text": "Microsoft Copilot may already be available in the apps you use every day—and accessing it is simpler than you might think. A common misconception is that getting started with Microsoft Copilot requires some kind of setup. But for many subscribers, there's nothing to install. If…",
+  "url": "https://www.youtube.com/watch?v=34Zmlax1kIw",
+  "image": "https://i.ytimg.com/vi/34Zmlax1kIw/hqdefault.jpg",
+  "publishedAt": "2026-12-09T22:00:05.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
   "id": "youtube:9Rc-DNRnGPU",
   "type": "youtube",
   "sourceId": "yt-community-learning",
