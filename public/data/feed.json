@@ -1,5 +1,77 @@
 [
  {
+  "id": "youtube:QXL985QIOVI",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Build Consistent Slides With Copilot in PowerPoint​",
+  "text": "Build consistent, on-brand decks when you add reusable instructions to templates in PowerPoint. The note sections guide how Copilot builds slides, so you drop them once and then get the same results every deck after. #MicrosoftCopilot #CopilotInPowerPoint",
+  "url": "https://www.youtube.com/watch?v=QXL985QIOVI",
+  "image": "https://i.ytimg.com/vi/QXL985QIOVI/hqdefault.jpg",
+  "publishedAt": "2026-12-11T18:00:26.000Z",
+  "topics": [
+   "Copilot",
+   "PowerPoint"
+  ]
+ },
+ {
+  "id": "youtube:AArxXolB6Dw",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "A Fresh Look at Microsoft Photos | OneDrive Customer Office Hours: Dec 2026",
+  "text": "This hour is an opportunity to ask the OneDrive team questions, share feedback, and learn more about the features we're building. Join us for a walkthrough of the updated Microsoft Photos app on Windows 11. See how the redesigned Gallery brings photos and videos from your PC,…",
+  "url": "https://www.youtube.com/watch?v=AArxXolB6Dw",
+  "image": "https://i.ytimg.com/vi/AArxXolB6Dw/hqdefault.jpg",
+  "publishedAt": "2026-12-11T16:00:07.000Z",
+  "topics": [
+   "OneDrive"
+  ]
+ },
+ {
+  "id": "youtube:7jjsbrIrGDU",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "AI Agent Risk: Runtime, Exposure, Blast Radius",
+  "text": "How is AI agent risk scored? The Microsoft Security stack continuously rates each agent Low, Medium, or High across three dimensions: runtime risk (signs it's already compromised), exposure (misconfigurations, excessive permissions, or weak guardrails), and blast radius (the…",
+  "url": "https://www.youtube.com/watch?v=7jjsbrIrGDU",
+  "image": "https://i.ytimg.com/vi/7jjsbrIrGDU/hqdefault.jpg",
+  "publishedAt": "2026-12-11T15:15:31.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:lA2xLPuk1mM",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Don't Let Local AI Agents Be a Blind Spot",
+  "text": "How do you keep local AI agents from becoming a security blind spot? Give each agent its own identity, so its sign-ins, tool calls, data access, and actions are attributed to the agent instead of looking like the user's activity — and isolate its execution from the user's…",
+  "url": "https://www.youtube.com/watch?v=lA2xLPuk1mM",
+  "image": "https://i.ytimg.com/vi/lA2xLPuk1mM/hqdefault.jpg",
+  "publishedAt": "2026-12-11T15:15:17.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:fC2WplyRIMQ",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "How to create a Power Automate Approvals dashboard with SPFx",
+  "text": "📺 Build a Power Automate Approvals dashboard directly in SharePoint with SPFx! Siddharth Vaghasia demonstrates an SPFx and React web part that brings pending approvals, requests you've created, completed decisions, and activity history into one place. Using Microsoft Graph's…",
+  "url": "https://www.youtube.com/watch?v=fC2WplyRIMQ",
+  "image": "https://i.ytimg.com/vi/fC2WplyRIMQ/hqdefault.jpg",
+  "publishedAt": "2026-12-11T08:10:36.000Z",
+  "topics": [
+   "SharePoint",
+   "Power Platform"
+  ]
+ },
+ {
   "id": "youtube:yr998ik2zO4",
   "type": "youtube",
   "sourceId": "yt-mechanics",
@@ -30,6 +102,22 @@
   ]
  },
  {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+  "type": "blog",
+  "sourceId": "tc-teams",
+  "source": "Tech Community: Teams",
+  "title": "What's New in Microsoft Teams | October - December 2026",
+  "text": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+  "image": null,
+  "publishedAt": "2026-12-10T22:40:35.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "Teams"
+  ]
+ },
+ {
   "id": "youtube:sutAuNuwAEc",
   "type": "youtube",
   "sourceId": "yt-copilot",
@@ -45,6 +133,20 @@
   ]
  },
  {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Microsoft Copilot Connectors Update: November 2026",
+  "text": "Your organization's most important work runs across CRM, IT service management, project tools, research databases and line-of-business systems. Microsoft Copilot Connectors bring that knowledge into Microsoft Copilot, grounded in the content that matters and governed by the…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
+  "image": null,
+  "publishedAt": "2026-12-10T20:42:49.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
   "id": "blog:https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft",
   "type": "blog",
   "sourceId": "m365-dev-blog",
@@ -55,6 +157,20 @@
   "image": null,
   "publishedAt": "2026-12-10T20:00:03.000Z",
   "topics": []
+ },
+ {
+  "id": "x:2131065982982492444",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "Reposted @brijones: I don't think any of us are really collaborating with AI yet. Right now, most of it is typing into a chat box and reading what comes back, which works for a quick question, but not when a team is trying to agree on a plan.\n\nTeams already know how to work through hard problems",
+  "url": "https://x.com/brijones/status/2131065982982492444",
+  "image": "https://pbs.twimg.com/amplify_video_thumb/2131065814585315328/img/d52LECUYT2QuqL8n.jpg",
+  "publishedAt": "2026-12-10T17:21:02.000Z",
+  "topics": [
+   "Teams"
+  ]
  },
  {
   "id": "youtube:XPBLTMwv-TA",
@@ -156,6 +272,21 @@
   ]
  },
  {
+  "id": "x:2130754355108205024",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "A quality marketing brief doesn’t have to take hours.\n\nUse Copilot Cowork to gather data about your user base and build a brief that pinpoints how you can measure success—so your team can hit the ground running and create a successful campaign. \n\nCheck out the full video here:",
+  "url": "https://x.com/MSFTCopilot/status/2130754355108205024",
+  "image": "https://pbs.twimg.com/media/HZE3JKWWkAELTGD.png",
+  "publishedAt": "2026-12-09T20:00:00.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
+  ]
+ },
+ {
   "id": "youtube:9Rc-DNRnGPU",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -167,6 +298,20 @@
   "publishedAt": "2026-12-09T18:53:32.000Z",
   "topics": [
    "Agents"
+  ]
+ },
+ {
+  "id": "x:2130726948448166101",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "Model choice, with the data commitments you rely on. \n\nStarting today, eligible organizations in the EU and EFTA can use Claude Opus 5.5 and Claude Sonnet 5.5 in Microsoft Copilot with processing within the EU Data Boundary.\n\nAdmins can choose where Claude models are hosted, or",
+  "url": "https://x.com/MSFTCopilot/status/2130726948448166101",
+  "image": null,
+  "publishedAt": "2026-12-09T18:11:06.000Z",
+  "topics": [
+   "Copilot"
   ]
  },
  {
@@ -273,6 +418,21 @@
   ]
  },
  {
+  "id": "x:2130346727211176260",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "From prepping weekly reviews to building launch plans and campaign briefs—this is how Copilot Cowork can enhance your marketing workflows.\n\nStay tuned for more.",
+  "url": "https://x.com/MSFTCopilot/status/2130346727211176260",
+  "image": "https://pbs.twimg.com/media/HZCDDvbXAAIFovW.png",
+  "publishedAt": "2026-12-08T17:00:14.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
+  ]
+ },
+ {
   "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/extend-copilot-with-the-expertise-and-systems-your-business/ba-p/4580082",
   "type": "blog",
   "sourceId": "tc-copilot",
@@ -315,6 +475,18 @@
    "Copilot",
    "Cowork"
   ]
+ },
+ {
+  "id": "x:2130308889682063790",
+  "type": "x",
+  "sourceId": "x-microsoft",
+  "source": "@Microsoft",
+  "title": null,
+  "text": "Reposted @satyanadella: AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it:\n\n• Place legal limits on the development and use of the most dangerous AI capabilities\n• Adopt safety regulation, including government evaluations, for advanced frontier models\n•",
+  "url": "https://x.com/satyanadella/status/2130308889682063790",
+  "image": null,
+  "publishedAt": "2026-12-08T14:56:26.000Z",
+  "topics": []
  },
  {
   "id": "blog:https://devblogs.microsoft.com/microsoft365dev/secure-by-design-keep-your-data-in-your-tenant-with-sharepoint-embedded",
@@ -383,22 +555,6 @@
   "publishedAt": "2026-12-07T19:28:30.000Z",
   "topics": [
    "Copilot"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "What's New in Microsoft Teams | October - December 2026",
-  "text": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
-  "image": null,
-  "publishedAt": "2026-12-07T18:13:24.000Z",
-  "topics": [
-   "Copilot",
-   "Agents",
-   "Teams"
   ]
  },
  {
@@ -1821,6 +1977,20 @@
   ]
  },
  {
+  "id": "x:2123481166737289514",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "Reposted @nicbstme: I can finally share what I’ve been working on at @Microsoft. I lead Today, the product you saw all over the Ignite conference this week.\n\nToday is a new form factor for work. It’s not a chat box it’s a Feed. While you sleep, an AI agent works in the background on your email, your",
+  "url": "https://x.com/nicbstme/status/2123481166737289514",
+  "image": "https://pbs.twimg.com/amplify_video_thumb/2123481053193248768/img/g4NaF9mnOHTs2qC1.jpg",
+  "publishedAt": "2026-11-20T00:35:47.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
   "id": "youtube:T8ZJNlZmz6E",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -1862,20 +2032,6 @@
   "topics": [
    "Copilot",
    "Excel"
-  ]
- },
- {
-  "id": "x:2123481166737289514",
-  "type": "x",
-  "sourceId": "x-msftcopilot",
-  "source": "@MSFTCopilot",
-  "title": null,
-  "text": "Reposted @nicbstme: I can finally share what I’ve been working on at @Microsoft. I lead Today, the product you saw all over the Ignite conference this week.\n\nToday is a new form factor for work. It’s not a chat box it’s a Feed. While you sleep, an AI agent works in the background on your email, your",
-  "url": "https://x.com/nicbstme/status/2123481166737289514",
-  "image": "https://pbs.twimg.com/amplify_video_thumb/2123481053193248768/img/g4NaF9mnOHTs2qC1.jpg",
-  "publishedAt": "2026-11-19T19:53:36.000Z",
-  "topics": [
-   "Agents"
   ]
  },
  {
