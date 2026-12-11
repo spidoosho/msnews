@@ -1,5 +1,91 @@
 [
  {
+  "id": "youtube:yr998ik2zO4",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Microsoft Execution Containers in Windows 11",
+  "text": "Can you stop a local AI agent from saving files where it shouldn't? Microsoft Execution Containers in Windows 11 isolate local agents from the operations they perform. Here, an agent comparing invoices tries to save missing invoices to a cloud-synced OneDrive folder and is…",
+  "url": "https://www.youtube.com/watch?v=yr998ik2zO4",
+  "image": "https://i.ytimg.com/vi/yr998ik2zO4/hqdefault.jpg",
+  "publishedAt": "2026-12-11T03:00:32.000Z",
+  "topics": [
+   "Agents",
+   "OneDrive"
+  ]
+ },
+ {
+  "id": "youtube:Ku86_sJWBvw",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Copilot, Microsoft 365 & Power Platform community call – 10th of December, 2026",
+  "text": "📺 Microsoft 365 & Power Platform Community call on December 10th, 2026. Recap on news and updates from Microsoft and community projects, followed by demos by the community on the art of possible within Microsoft 365 and Power Platform. ✨ Call included three demos: • Eliott…",
+  "url": "https://www.youtube.com/watch?v=Ku86_sJWBvw",
+  "image": "https://i.ytimg.com/vi/Ku86_sJWBvw/hqdefault.jpg",
+  "publishedAt": "2026-12-11T00:31:56.000Z",
+  "topics": [
+   "Copilot",
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "youtube:sutAuNuwAEc",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Get help with your busywork | Copilot Cowork",
+  "text": "Too much on your plate? Copilot Cowork can help take on complex tasks for you, so you can focus on what matters most. Just ask, step away, and come back to finished work. With Copilot Cowork, you describe what you need and Copilot makes a plan, and gets to work. Learn more:…",
+  "url": "https://www.youtube.com/watch?v=sutAuNuwAEc",
+  "image": "https://i.ytimg.com/vi/sutAuNuwAEc/hqdefault.jpg",
+  "publishedAt": "2026-12-10T22:00:32.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
+  ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft",
+  "text": "Office.js is now available from a new CDN endpoint on the .microsoft domain with more secure defaults, helping simplify allow list coordination with IT admins and making it easier to deploy add-ins to enterprise customers. The post Reducing friction when deploying Office Add-ins…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/",
+  "image": null,
+  "publishedAt": "2026-12-10T20:00:03.000Z",
+  "topics": []
+ },
+ {
+  "id": "youtube:XPBLTMwv-TA",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "High-Risk AI Agent Blocked by Conditional Access",
+  "text": "What stops an AI agent once it's high risk? A local agent asked to look up a customer by Social Security number is blocked, and Endpoint data loss prevention flags the sensitive information. Now marked high risk, the agent can't even build a Q3 revenue dashboard from Snowflake —…",
+  "url": "https://www.youtube.com/watch?v=XPBLTMwv-TA",
+  "image": "https://i.ytimg.com/vi/XPBLTMwv-TA/hqdefault.jpg",
+  "publishedAt": "2026-12-10T15:00:18.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:82GJ5S4DbxU",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Copilot Extensibility Community Call - December 9th, 2026",
+  "text": "📺 Copilot Extensibility community call on December 9th, 2026. A recap of news and updates on Copilot extensibility from Microsoft, followed by demos typically presented by Microsoft speakers. Topics typically covered in this call include Microsoft 365 Copilot, Copilot Cowork,…",
+  "url": "https://www.youtube.com/watch?v=82GJ5S4DbxU",
+  "image": "https://i.ytimg.com/vi/82GJ5S4DbxU/hqdefault.jpg",
+  "publishedAt": "2026-12-10T09:37:04.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
+  ]
+ },
+ {
   "id": "youtube:MJ5ZtCRegmg",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -537,7 +623,7 @@
   "type": "youtube",
   "sourceId": "yt-kevin",
   "source": "Kevin Stratvert",
-  "title": "How to Use Microsoft Copilot in Outlook – Tutorial for Beginners",
+  "title": "How to Use Microsoft Copilot in Outlook – 2027 Tutorial for Beginners",
   "text": "Microsoft Copilot in Outlook is more powerful than ever! In this step-by-step tutorial for beginners, I'll show you how to use Microsoft 365 Copilot in Outlook, including some of the latest AI-powered features. We'll also explore how Microsoft's Work IQ helps Copilot understand…",
   "url": "https://www.youtube.com/watch?v=_TPnQwieQfE",
   "image": "https://i.ytimg.com/vi/_TPnQwieQfE/hqdefault.jpg",
