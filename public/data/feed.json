@@ -1,5 +1,61 @@
 [
  {
+  "id": "youtube:wgYFYmLdQTo",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Crafting SharePoint Search for improved user experience",
+  "text": "📺 How do you help people find the right SharePoint documents without making them learn advanced search? David Duncan explores practical ways to shape SharePoint search around real user needs, particularly for frontline teams in engineering, construction, healthcare, and aged…",
+  "url": "https://www.youtube.com/watch?v=wgYFYmLdQTo",
+  "image": "https://i.ytimg.com/vi/wgYFYmLdQTo/hqdefault.jpg",
+  "publishedAt": "2026-12-12T08:10:10.000Z",
+  "topics": [
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Microsoft Copilot Connectors Update: November 2026",
+  "text": "Your organization's most important work runs across CRM, IT service management, project tools, research databases and line-of-business systems. Microsoft Copilot Connectors bring that knowledge into Microsoft Copilot, grounded in the content that matters and governed by the…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
+  "image": null,
+  "publishedAt": "2026-12-11T22:05:10.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "youtube:p9NNaAAI0TU",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Basic prompting: How to talk to Copilot",
+  "text": "Microsoft Copilot makes it easy to start prompting—even if you don’t know exactly what to say. Is there a specific format you need to follow? How do you get the words exactly right? Good news: there isn't a secret formula. A prompt is simply a request or instruction you give…",
+  "url": "https://www.youtube.com/watch?v=p9NNaAAI0TU",
+  "image": "https://i.ytimg.com/vi/p9NNaAAI0TU/hqdefault.jpg",
+  "publishedAt": "2026-12-11T21:00:08.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "What it takes to get maximum ROI from AI Agents",
+  "text": "Enterprise AI discussions used to be about possibilities. Today, they’re about cost, return, governance, and scale. Having recently returned from this year’s PPCC and Ignite I can say the energy among customers was extraordinary. I think that’s because we’re at a pivotal moment;…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453",
+  "image": null,
+  "publishedAt": "2026-12-11T18:49:49.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
   "id": "youtube:QXL985QIOVI",
   "type": "youtube",
   "sourceId": "yt-copilot",
@@ -12,6 +68,20 @@
   "topics": [
    "Copilot",
    "PowerPoint"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into/ba-p/4579444",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "No system left behind: bring your on-premises knowledge into Microsoft Copilot",
+  "text": "AI is only as useful as the knowledge it can reach. In many large organizations, a good share of that knowledge never moved to the cloud. Engineering teams keep product documentation in a self-hosted Confluence wiki. Finance, quality and legal teams each run their own network…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into/ba-p/4579444",
+  "image": null,
+  "publishedAt": "2026-12-11T16:28:04.000Z",
+  "topics": [
+   "Copilot"
   ]
  },
  {
@@ -130,20 +200,6 @@
   "topics": [
    "Copilot",
    "Cowork"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
-  "type": "blog",
-  "sourceId": "tc-copilot",
-  "source": "Tech Community: Copilot",
-  "title": "Microsoft Copilot Connectors Update: November 2026",
-  "text": "Your organization's most important work runs across CRM, IT service management, project tools, research databases and line-of-business systems. Microsoft Copilot Connectors bring that knowledge into Microsoft Copilot, grounded in the content that matters and governed by the…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
-  "image": null,
-  "publishedAt": "2026-12-10T20:42:49.000Z",
-  "topics": [
-   "Copilot"
   ]
  },
  {
@@ -510,7 +566,7 @@
   "title": "AI safety can’t wait—We need bold action now to protect the public",
   "text": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving…",
   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-  "image": "https://blogs.microsoft.com/wp-content/uploads/2026/12/OMB-AI-Safety-Framework-Inline-Image-1.png",
+  "image": null,
   "publishedAt": "2026-12-08T12:00:02.000Z",
   "topics": []
  },
@@ -735,7 +791,7 @@
   "type": "youtube",
   "sourceId": "yt-copilot",
   "source": "Microsoft Copilot",
-  "title": "Making Edits and Improvements with Copilot in Word​",
+  "title": "Making edits and improvements with Copilot in Word​",
   "text": "Let Copilot in Word review your draft. Then, make it your own. CVP Drena Kusari, shows us how to use Copilot in Word to better improve the content, structure, and clarity of a document without changing your voice or the intentions behind your writing. #MicrosoftCopilot…",
   "url": "https://www.youtube.com/watch?v=7iWS9wnLfk4",
   "image": "https://i.ytimg.com/vi/7iWS9wnLfk4/hqdefault.jpg",
@@ -927,7 +983,7 @@
   "type": "youtube",
   "sourceId": "yt-copilot",
   "source": "Microsoft Copilot",
-  "title": "Where to Start With Skills in Copilot in PowerPoint​",
+  "title": "Where to start with Skills in Copilot in PowerPoint​",
   "text": "Copilot in PowerPoint has saved instructions you can reuse again and again. Try built-in ones like “Review this presentation” or “Interactive slides,” or make custom skills with Copilot to address specific reoccurring tasks. #MicrosoftCopilot #CopilotInPowerPoint",
   "url": "https://www.youtube.com/watch?v=JFhA51k89mk",
   "image": "https://i.ytimg.com/vi/JFhA51k89mk/hqdefault.jpg",
@@ -1201,7 +1257,7 @@
   "type": "youtube",
   "sourceId": "yt-copilot",
   "source": "Microsoft Copilot",
-  "title": "Tracking Changes In Your Docs With Copilot In Word​",
+  "title": "Tracking changes in your docs with Copilot in Word​",
   "text": "When you have multiple rounds of edits, it’s hard to remember what changed and why. That's why CVP Drena Kusari tracks changes with Copilot in Word to discover outdated areas in her document and make edits that allow her to complete her final draft without second guessing…",
   "url": "https://www.youtube.com/watch?v=GWMZwz1GF5E",
   "image": "https://i.ytimg.com/vi/GWMZwz1GF5E/hqdefault.jpg",
