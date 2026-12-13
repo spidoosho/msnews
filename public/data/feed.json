@@ -1,5 +1,20 @@
 [
  {
+  "id": "youtube:QpM_QmQUX8g",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Agent 365 Inventory of Local AI Agents",
+  "text": "Which AI agents are running on your endpoints? Agent 365 provides a full inventory of agents operating in your environment, including those running locally on managed devices. Microsoft Defender discovers them, and you see instances per agent, risk levels, active users, session…",
+  "url": "https://www.youtube.com/watch?v=QpM_QmQUX8g",
+  "image": "https://i.ytimg.com/vi/QpM_QmQUX8g/hqdefault.jpg",
+  "publishedAt": "2026-12-12T17:45:26.000Z",
+  "topics": [
+   "Agents",
+   "Security & Admin"
+  ]
+ },
+ {
   "id": "youtube:wgYFYmLdQTo",
   "type": "youtube",
   "sourceId": "yt-community-learning",
