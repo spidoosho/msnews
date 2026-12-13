@@ -1,5 +1,19 @@
 [
  {
+  "id": "youtube:FED326ovnl4",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "How to govern Sites.Selected Access",
+  "text": "📺 How do you govern Sites.Selected permissions across SharePoint Online instead of granting access and losing track of it? Fabian Hutzli demonstrates PuntoBello SPO Permissions Governance, an open-source solution for managing scoped application access to SharePoint sites,…",
+  "url": "https://www.youtube.com/watch?v=FED326ovnl4",
+  "image": "https://i.ytimg.com/vi/FED326ovnl4/hqdefault.jpg",
+  "publishedAt": "2026-12-13T08:10:37.000Z",
+  "topics": [
+   "SharePoint"
+  ]
+ },
+ {
   "id": "youtube:QpM_QmQUX8g",
   "type": "youtube",
   "sourceId": "yt-mechanics",
@@ -9473,22 +9487,6 @@
   "topics": [
    "Copilot",
    "Copilot Studio",
-   "Agents"
-  ]
- },
- {
-  "id": "blog:https://www.microsoft.com/en-us/copilot/blog/2026/06/16/copilot-cowork-is-now-generally-available",
-  "type": "blog",
-  "sourceId": "ms-365-blog",
-  "source": "Microsoft Copilot Blog",
-  "title": "Copilot Cowork is now generally available",
-  "text": "Cowork is the fastest growing feature in the history of our Frontier program, and Cowork has among the highest user satisfaction of any Copilot or agent experience we have shipped. The post Copilot Cowork is now generally available appeared first on AI at Work Blog .",
-  "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/16/copilot-cowork-is-now-generally-available/",
-  "image": null,
-  "publishedAt": "2026-06-16T15:00:00.000Z",
-  "topics": [
-   "Copilot",
-   "Cowork",
    "Agents"
   ]
  }
