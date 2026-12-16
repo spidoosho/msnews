@@ -1,5 +1,71 @@
 [
  {
+  "id": "youtube:R_cWRNntzUg",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Deep dive on the technical implementation of Copilot UX components",
+  "text": "📺 Take a technical deep dive into Copilot UX components with Vesa Juvonen. See how SharePoint Framework (SPFx) solutions associate interactive UX components with declarative agents, how natural-language intent determines which component Copilot renders, and how the experience…",
+  "url": "https://www.youtube.com/watch?v=R_cWRNntzUg",
+  "image": "https://i.ytimg.com/vi/R_cWRNntzUg/hqdefault.jpg",
+  "publishedAt": "2026-12-16T08:10:12.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:lSf_BTq9aKI",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "One UX for Copilot, Teams, Outlook and SharePoint | Copilot UX components",
+  "text": "Go beyond text across Microsoft 365. Build a Copilot UX component once and use the same experience in Microsoft 365 Copilot, as a Microsoft Teams tab, as an app in Outlook and on SharePoint pages, identical to its full-screen view in Copilot. In this video, one Contoso account…",
+  "url": "https://www.youtube.com/watch?v=lSf_BTq9aKI",
+  "image": "https://i.ytimg.com/vi/lSf_BTq9aKI/hqdefault.jpg",
+  "publishedAt": "2026-12-16T04:30:24.000Z",
+  "topics": [
+   "Copilot",
+   "Teams",
+   "SharePoint",
+   "Outlook"
+  ]
+ },
+ {
+  "id": "youtube:Ei2ERifVEFo",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Write once. Use it everywhere in Microsoft 365",
+  "text": "Go beyond text across Microsoft 365. One Copilot UX component, the same full-screen view in Copilot, a Teams tab, an Outlook app and a SharePoint page. Write it once, use it everywhere. Get started → https://aka.ms/spfx/copilot #Copilot #Microsoft365 #MicrosoftTeams #AI #Agents…",
+  "url": "https://www.youtube.com/watch?v=Ei2ERifVEFo",
+  "image": "https://i.ytimg.com/vi/Ei2ERifVEFo/hqdefault.jpg",
+  "publishedAt": "2026-12-16T04:30:22.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "Teams",
+   "SharePoint",
+   "Outlook"
+  ]
+ },
+ {
+  "id": "youtube:9gVt3RoBDj8",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Microsoft Defender Blocks Repo Prompt Injection",
+  "text": "What happens when a Git repo hides malicious instructions for your AI agent? GitHub Copilot is asked to improve visualizations using a linked repo that contains hidden instructions designed to redirect it, and Microsoft Defender detects and blocks the prompt injection attempt on…",
+  "url": "https://www.youtube.com/watch?v=9gVt3RoBDj8",
+  "image": "https://i.ytimg.com/vi/9gVt3RoBDj8/hqdefault.jpg",
+  "publishedAt": "2026-12-16T03:30:35.000Z",
+  "topics": [
+   "Agents",
+   "Security & Admin"
+  ]
+ },
+ {
   "id": "youtube:3ZcZHcja85s",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -15,6 +81,65 @@
   ]
  },
  {
+  "id": "x:2132948324240023594",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "More model choice in Microsoft Copilot: Mistral Large 4 begins rolling out in Copilot Cowork for Frontier customers, and Grok is now generally available. Learn more: msft.it/6013xkSYZ",
+  "url": "https://x.com/MSFTCopilot/status/2132948324240023594",
+  "image": "https://pbs.twimg.com/media/HZnBMi9XAAAdP7g.jpg",
+  "publishedAt": "2026-12-15T21:18:03.000Z",
+  "topics": [
+   "Copilot",
+   "Cowork"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
+  "text": "No single model is best at everything. That's why Copilot brings models from multiple providers into one governed experience, so you can pick the model that fits the task and switch when another fits better. Today we're adding more choices. Mistral Large 4: an option from a…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
+  "image": null,
+  "publishedAt": "2026-12-15T20:07:50.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Your plugins, available across all apps",
+  "text": "A customer renewal touches finance, sales, legal, and a business lead. Plugins keep the work connected at each handoff, so nothing is lost or rebuilt along the way. Today, the Microsoft plugin registry is generally available in Word and Excel, with PowerPoint rolling out through…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076",
+  "image": null,
+  "publishedAt": "2026-12-15T19:20:52.000Z",
+  "topics": [
+   "Excel",
+   "Word",
+   "PowerPoint"
+  ]
+ },
+ {
+  "id": "x:2132890934358733296",
+  "type": "x",
+  "sourceId": "x-microsoft",
+  "source": "@Microsoft",
+  "title": null,
+  "text": "Our 2027 tech outlook is in, and we've got questions. Seven Microsoft leaders share their perspectives: msft.it/6004xk536",
+  "url": "https://x.com/Microsoft/status/2132890934358733296",
+  "image": "https://pbs.twimg.com/media/HZmIa1Sb0AAxHyQ.jpg",
+  "publishedAt": "2026-12-15T17:30:00.000Z",
+  "topics": [
+   "Outlook"
+  ]
+ },
+ {
   "id": "youtube:dJcXXE8H7KU",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -26,6 +151,22 @@
   "publishedAt": "2026-12-15T16:00:05.000Z",
   "topics": [
    "OneDrive"
+  ]
+ },
+ {
+  "id": "x:2132864640061252076",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "More than 30 seasons of data. Thousands of football careers. See how Tom Greenwood uses Copilot in Excel and PowerPoint to help the Premier League analyze player data and inform Hall of Fame picks.",
+  "url": "https://x.com/MSFTCopilot/status/2132864640061252076",
+  "image": "https://pbs.twimg.com/media/HZl1FloWgAARz3d.jpg",
+  "publishedAt": "2026-12-15T15:45:31.000Z",
+  "topics": [
+   "Copilot",
+   "Excel",
+   "PowerPoint"
   ]
  },
  {
@@ -111,6 +252,20 @@
   "publishedAt": "2026-12-14T21:14:23.000Z",
   "topics": [
    "Agents"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-365-blog/defined-terms-in-microsoft-word/ba-p/4581514",
+  "type": "blog",
+  "sourceId": "tc-m365",
+  "source": "Tech Community: Microsoft 365",
+  "title": "Defined Terms in Microsoft Word",
+  "text": "Defined Terms in Word shows you the definition of a term alongside the text you are reading so you can check exactly what a term means without losing your place, making it easier to navigate long and complex documents. The problem Defined terms and acronyms allow complex…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/defined-terms-in-microsoft-word/ba-p/4581514",
+  "image": null,
+  "publishedAt": "2026-12-14T20:19:46.000Z",
+  "topics": [
+   "Word"
   ]
  },
  {
