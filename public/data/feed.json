@@ -1,5 +1,176 @@
 [
  {
+  "id": "youtube:3ZcZHcja85s",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Copilot, Microsoft 365 & Power Platform weekly call – 15th of December, 2026",
+  "text": "📺 Copilot, Microsoft 365 & Power Platform community call on December 15th 2026. Recap on news and updates from Microsoft, followed with demos typically by Microsoft presenters. ✨ Call included three demos: • Sarah Mathurin - Getting started on building organizational Knowledge…",
+  "url": "https://www.youtube.com/watch?v=3ZcZHcja85s",
+  "image": "https://i.ytimg.com/vi/3ZcZHcja85s/hqdefault.jpg",
+  "publishedAt": "2026-12-15T23:37:43.000Z",
+  "topics": [
+   "Copilot",
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "youtube:dJcXXE8H7KU",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Microsoft OneDrive's 2026 Year in Review | Sync Up Podcast: December 2026",
+  "text": "That's a wrap on 2026, and it was a big year for OneDrive. In this year-end episode of Sync Up by Microsoft 365, Stephen Rice and Arvind Mishra sit down with OneDrive leaders Arwa Tyebkhan, Gaia Carini and Kalpana Berman. They look back on the moments that shaped the year and…",
+  "url": "https://www.youtube.com/watch?v=dJcXXE8H7KU",
+  "image": "https://i.ytimg.com/vi/dJcXXE8H7KU/hqdefault.jpg",
+  "publishedAt": "2026-12-15T16:00:05.000Z",
+  "topics": [
+   "OneDrive"
+  ]
+ },
+ {
+  "id": "youtube:0gQQonJnY80",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Intune Containment Policies for Local AI Agents",
+  "text": "How do you grant or deny a local AI agent access to a specific folder? An agent asked to build a dashboard from the CustomerData folder on the local drive is blocked, because that location holds sensitive data. Adding C:\\CustomerData as read-only in a Microsoft Intune…",
+  "url": "https://www.youtube.com/watch?v=0gQQonJnY80",
+  "image": "https://i.ytimg.com/vi/0gQQonJnY80/hqdefault.jpg",
+  "publishedAt": "2026-12-15T15:30:13.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "Secure by design: Stay in control of ISV app access – Part 2",
+  "text": "With this three-part Secure by design series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside the Microsoft 365 consuming tenant, under your policies, your identities, and your audit log. We take you…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/",
+  "image": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/12/ContainerTypeArchitecture.webp",
+  "publishedAt": "2026-12-15T14:00:30.000Z",
+  "topics": [
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:ZjjXvVwLBmE",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Announcing organization page templates in SharePoint",
+  "text": "📺 Learn how organization page templates in SharePoint Brand Center let you create, publish and share reusable page starting points across every site in your company. In this Microsoft 365 feature demo, a SharePoint Experience product manager shows two ways to create a template…",
+  "url": "https://www.youtube.com/watch?v=ZjjXvVwLBmE",
+  "image": "https://i.ytimg.com/vi/ZjjXvVwLBmE/hqdefault.jpg",
+  "publishedAt": "2026-12-15T09:39:36.000Z",
+  "topics": [
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:pvDyRxx8Vfc",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "End to end business process transformation with apps, agents and workflows AI in Copilot Studio",
+  "text": "📺 See how Copilot Studio can bring apps, agents, and workflows together to support an end-to-end business process. Vid Chari demonstrates a fictional pharmaceutical launch scenario where a team manages regions, milestones, blockers, and approval decisions in SharePoint lists.…",
+  "url": "https://www.youtube.com/watch?v=pvDyRxx8Vfc",
+  "image": "https://i.ytimg.com/vi/pvDyRxx8Vfc/hqdefault.jpg",
+  "publishedAt": "2026-12-15T08:10:22.000Z",
+  "topics": [
+   "Copilot",
+   "Copilot Studio",
+   "Agents",
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:einQxyasBRc",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Why AI needs information architecture | Mondays at Microsoft (Episode 101)",
+  "text": "Start your week with the Microsoft news you actually need to know. Karuana Gatimu and Heather Cook welcome Zach Rosenfield, Vice President of Product for Content AI in Microsoft 365, to explain why AI needs information architecture, with a demo to show it. Plus: why Microsoft…",
+  "url": "https://www.youtube.com/watch?v=einQxyasBRc",
+  "image": "https://i.ytimg.com/vi/einQxyasBRc/hqdefault.jpg",
+  "publishedAt": "2026-12-15T05:03:34.000Z",
+  "topics": []
+ },
+ {
+  "id": "youtube:wgL8xyiDJDE",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Sandbox GitHub Copilot to Approved Folders",
+  "text": "Can a local AI agent read every file on your PC? Not when it runs in a Microsoft Execution Containers (MXC) sandbox scoped to approved folders. GitHub Copilot, running locally on Windows with explicit folder access, lists the files in an approved AgentWorkspace folder on the C…",
+  "url": "https://www.youtube.com/watch?v=wgL8xyiDJDE",
+  "image": "https://i.ytimg.com/vi/wgL8xyiDJDE/hqdefault.jpg",
+  "publishedAt": "2026-12-14T21:14:23.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:gt58dZM2kcU",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Microsoft Execution Containers | Security and Controls",
+  "text": "Run local AI agents on your Windows PCs inside boundaries you define. Put agents like GitHub Copilot, OpenClaw, and OpenAI Codex to work in Microsoft Execution Containers, limit each one to the files, networks, and system resources you approve, and push containment policies…",
+  "url": "https://www.youtube.com/watch?v=gt58dZM2kcU",
+  "image": "https://i.ytimg.com/vi/gt58dZM2kcU/hqdefault.jpg",
+  "publishedAt": "2026-12-14T17:28:43.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:z0hTFZ9L3uQ",
+  "type": "youtube",
+  "sourceId": "yt-shane",
+  "source": "Shane Young",
+  "title": "Microsoft Power Apps Team Reveals What’s Coming Next for Canvas Apps",
+  "text": "I sat down with Tasha Scott and McCall Saltzman from Microsoft to talk about what’s changing for Canvas Apps at the Power Platform Community Conference 2026. And they had some pretty big news. Microsoft just announced a new in-studio coding agent that lets you work with AI…",
+  "url": "https://www.youtube.com/watch?v=z0hTFZ9L3uQ",
+  "image": "https://i.ytimg.com/vi/z0hTFZ9L3uQ/hqdefault.jpg",
+  "publishedAt": "2026-12-14T13:30:23.000Z",
+  "topics": [
+   "Agents",
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "GitHub Copilot meets Microsoft IQ!",
+  "text": "What if your coding assistant understood not only your repository, but also the business behind it? Today, with Microsoft IQ, and Work IQ in particular, GitHub Copilot can securely bring requirements, conversations, and decisions stored in Microsoft 365 directly into an…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
+  "image": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/12/Microsoft-IQ-Platform-300x169.webp",
+  "publishedAt": "2026-12-14T10:36:31.000Z",
+  "topics": []
+ },
+ {
+  "id": "youtube:l-OhnVT83e0",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Building an Enterprise Prompt Library with Copilot CLI",
+  "text": "📺 How can GitHub Copilot CLI help build a governed enterprise prompt library? Ritu Hooda demonstrates a solution that captures employee prompts through Microsoft Forms, stores structured submissions in a SharePoint list, and uses Power Automate to manage submission…",
+  "url": "https://www.youtube.com/watch?v=l-OhnVT83e0",
+  "image": "https://i.ytimg.com/vi/l-OhnVT83e0/hqdefault.jpg",
+  "publishedAt": "2026-12-14T08:10:11.000Z",
+  "topics": [
+   "Copilot",
+   "SharePoint",
+   "Power Platform"
+  ]
+ },
+ {
   "id": "youtube:FED326ovnl4",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -9455,23 +9626,6 @@
   "topics": [
    "Copilot",
    "Cowork"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/engage-customers-with-teams-phone-agent-and-custom-voice-agents/ba-p/4526829",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "Engage customers with Teams Phone Agent and custom voice agents built in Copilot Studio",
-  "text": "It’s often difficult for businesses to serve every customer right away during surges in call volumes. Callers sit on hold while staff race to work through the backlog. Meanwhile, agentic voice AI is opening entirely new ways to serve customers, such as getting answers to…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/engage-customers-with-teams-phone-agent-and-custom-voice-agents/ba-p/4526829",
-  "image": null,
-  "publishedAt": "2026-06-18T14:14:39.000Z",
-  "topics": [
-   "Copilot",
-   "Copilot Studio",
-   "Agents",
-   "Teams"
   ]
  }
 ]
