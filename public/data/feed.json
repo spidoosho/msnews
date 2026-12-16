@@ -1,5 +1,49 @@
 [
  {
+  "id": "youtube:4busu_r974Q",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Get up to speed faster | WorkIQ in Copilot",
+  "text": "Feeling lost on a project? WorkIQ in Copilot can help connect the context from your work, so you can catch up, see who owns what, and know where to start. Getting up to speed usually means digging through old threads, chasing people down, and guessing at what's already been…",
+  "url": "https://www.youtube.com/watch?v=4busu_r974Q",
+  "image": "https://i.ytimg.com/vi/4busu_r974Q/hqdefault.jpg",
+  "publishedAt": "2026-12-16T21:00:02.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "Ignite 2026 recap: building AI agents that work with your team",
+  "text": "At Microsoft Ignite 2026, Natalie, Umang and Ricky from the Teams Agent Platform team showed what developers can build when AI agents work as teammates in Microsoft Teams, inside the conversations where teams make decisions and get work done. For the full list of announcements,…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team/",
+  "image": null,
+  "publishedAt": "2026-12-16T19:48:10.000Z",
+  "topics": [
+   "Agents",
+   "Teams"
+  ]
+ },
+ {
+  "id": "youtube:N5RSK13bWqQ",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Track Local Agent Actions in Microsoft Defender",
+  "text": "Was it the agent or the user? A pull request in GitHub shows the agent's display name, from its agent ID, as the author, and Task Manager shows Windows assigning the same Microsoft Entra identity to the agent session. With that identity and activity signals from Windows, Agent…",
+  "url": "https://www.youtube.com/watch?v=N5RSK13bWqQ",
+  "image": "https://i.ytimg.com/vi/N5RSK13bWqQ/hqdefault.jpg",
+  "publishedAt": "2026-12-16T15:45:28.000Z",
+  "topics": [
+   "Agents",
+   "Security & Admin"
+  ]
+ },
+ {
   "id": "youtube:R_cWRNntzUg",
   "type": "youtube",
   "sourceId": "yt-community-learning",
