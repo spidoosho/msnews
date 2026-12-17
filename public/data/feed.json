@@ -1,5 +1,34 @@
 [
  {
+  "id": "youtube:UnoCarmklg8",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Autopilot in Copilot: Expense Reports on a Remote Computer",
+  "text": "Can an AI agent fill out your expense report in a web app? Autopilot in Microsoft Copilot finds the receipts in your inbox, then enters each line item and uploads receipts in your business web app from a browser on a Remote Computer. It pauses for your input on charges like a…",
+  "url": "https://www.youtube.com/watch?v=UnoCarmklg8",
+  "image": "https://i.ytimg.com/vi/UnoCarmklg8/hqdefault.jpg",
+  "publishedAt": "2026-12-17T15:45:14.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
+  "id": "youtube:9lP8adok1t0",
+  "type": "youtube",
+  "sourceId": "yt-kevin",
+  "source": "Kevin Stratvert",
+  "title": "How to Use Google's NEW Gemini Agent for FREE",
+  "text": "Learn how to use Google's new Gemini Agent for free. In this step-by-step tutorial, I'll show you how to connect Gmail, Google Calendar, and Google Drive, find important emails, draft replies, update your calendar, and get proactive updates. We'll also plan a trip, set up hotel…",
+  "url": "https://www.youtube.com/watch?v=9lP8adok1t0",
+  "image": "https://i.ytimg.com/vi/9lP8adok1t0/hqdefault.jpg",
+  "publishedAt": "2026-12-17T14:00:35.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
   "id": "youtube:9QVcEViQVy0",
   "type": "youtube",
   "sourceId": "yt-community-learning",
