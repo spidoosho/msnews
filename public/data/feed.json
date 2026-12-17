@@ -1,5 +1,35 @@
 [
  {
+  "id": "youtube:cQAZtwpQzqc",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Edit decks on the go with Copilot in PowerPoint​",
+  "text": "Make last-minute changes from virtually anywhere with Copilot in PowerPoint on mobile. Just tell Copilot what to change when you’re on the way to your next meeting. #MicrosoftCopilot #CopilotInPowerPoint",
+  "url": "https://www.youtube.com/watch?v=cQAZtwpQzqc",
+  "image": "https://i.ytimg.com/vi/cQAZtwpQzqc/hqdefault.jpg",
+  "publishedAt": "2026-12-17T18:00:40.000Z",
+  "topics": [
+   "Copilot",
+   "PowerPoint"
+  ]
+ },
+ {
+  "id": "youtube:qjJvzrgQM70",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "How to Take Copilot Adoption From Launch to Scale | ESPC 2026",
+  "text": "Turning on licenses isn't adoption. Karuana Gatimu and Bryan Wofford share how to take Copilot and agents from launch to scale, people first. Recorded on the last day of ESPC 2026 in Amsterdam, this session gets practical about what happens after you launch Copilot. Karuana and…",
+  "url": "https://www.youtube.com/watch?v=qjJvzrgQM70",
+  "image": "https://i.ytimg.com/vi/qjJvzrgQM70/hqdefault.jpg",
+  "publishedAt": "2026-12-17T17:00:33.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
   "id": "youtube:UnoCarmklg8",
   "type": "youtube",
   "sourceId": "yt-mechanics",
@@ -103,21 +133,6 @@
   "topics": [
    "Copilot",
    "Excel"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
-  "type": "blog",
-  "sourceId": "tc-copilot",
-  "source": "Tech Community: Copilot",
-  "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work",
-  "text": "As Copilot and agents become part of your everyday work, you increasingly rely on them to help you complete tasks, make decisions, and move work forward. Just as you expect colleagues to understand your preferences, ways of working, and the context behind what you're doing, you…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
-  "image": null,
-  "publishedAt": "2026-12-16T20:32:33.000Z",
-  "topics": [
-   "Copilot",
-   "Agents"
   ]
  },
  {
@@ -2751,6 +2766,21 @@
   "publishedAt": "2026-11-18T17:00:09.000Z",
   "topics": [
    "Copilot"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work",
+  "text": "As Copilot and agents become part of your everyday work, you increasingly rely on them to help you complete tasks, make decisions, and move work forward. Just as you expect colleagues to understand your preferences, ways of working, and the context behind what you're doing, you…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
+  "image": null,
+  "publishedAt": "2026-11-18T16:08:44.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
   ]
  },
  {
