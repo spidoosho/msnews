@@ -1,5 +1,22 @@
 [
  {
+  "id": "youtube:S1mL6FyeL9M",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Microsoft Copilot Studio & Power Platform community call – December 2026",
+  "text": "📺 Microsoft Copilot Studio & Power Platform community call on December 16th, 2026. Recap from Microsoft, followed by demos by the community. ✨ Call included three demos: • Dhaval Shah - Beyond Answers: A Copilot Studio Agent That Acts on Dataverse, With People in Control •…",
+  "url": "https://www.youtube.com/watch?v=S1mL6FyeL9M",
+  "image": "https://i.ytimg.com/vi/S1mL6FyeL9M/hqdefault.jpg",
+  "publishedAt": "2026-12-16T23:47:43.000Z",
+  "topics": [
+   "Copilot",
+   "Copilot Studio",
+   "Agents",
+   "Power Platform"
+  ]
+ },
+ {
   "id": "youtube:4busu_r974Q",
   "type": "youtube",
   "sourceId": "yt-copilot",
@@ -11,6 +28,21 @@
   "publishedAt": "2026-12-16T21:00:02.000Z",
   "topics": [
    "Copilot"
+  ]
+ },
+ {
+  "id": "x:2133270577666478466",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "Reposted @brijones: This might be the most frustrating feeling in Excel. You open a workbook your team has been working in, and the schedule dates are wrong. Someone made changes, and going back to an old version would throw away everyone else's work.\n\nYou can ask Excel Copilot what that person",
+  "url": "https://x.com/brijones/status/2133270577666478466",
+  "image": "https://pbs.twimg.com/amplify_video_thumb/2133270519927742464/img/aHNgIRgVO_w7Sfdq.jpg",
+  "publishedAt": "2026-12-16T20:40:28.000Z",
+  "topics": [
+   "Copilot",
+   "Excel"
   ]
  },
  {
@@ -459,7 +491,7 @@
   "type": "youtube",
   "sourceId": "yt-copilot",
   "source": "Microsoft Copilot",
-  "title": "Build Consistent Slides With Copilot in PowerPoint​",
+  "title": "Build consistent slides with Copilot in PowerPoint",
   "text": "Build consistent, on-brand decks when you add reusable instructions to templates in PowerPoint. The note sections guide how Copilot builds slides, so you drop them once and then get the same results every deck after. #MicrosoftCopilot #CopilotInPowerPoint",
   "url": "https://www.youtube.com/watch?v=QXL985QIOVI",
   "image": "https://i.ytimg.com/vi/QXL985QIOVI/hqdefault.jpg",
