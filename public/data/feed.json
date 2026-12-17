@@ -1,5 +1,36 @@
 [
  {
+  "id": "youtube:9QVcEViQVy0",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Getting Creative with SharePoint Dashboards",
+  "text": "📺 Turn your SharePoint learning resources into interactive dashboards without starting from scratch! Richard Plantt demonstrates how to use Copilot in SharePoint to create an HTML dashboard from a document library, then refine it through follow-up prompts. Starting with a…",
+  "url": "https://www.youtube.com/watch?v=9QVcEViQVy0",
+  "image": "https://i.ytimg.com/vi/9QVcEViQVy0/hqdefault.jpg",
+  "publishedAt": "2026-12-17T08:10:37.000Z",
+  "topics": [
+   "Copilot",
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:uG4yNB362Kk",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "OpenClaw in Microsoft Teams With Work IQ",
+  "text": "Can a local agent like OpenClaw have its own identity? Running inside a Microsoft Execution Container (MXC) on a Windows device, OpenClaw registers its own Microsoft Entra identity, distinct from the signed-in user's account. In Microsoft Teams it answers under that identity,…",
+  "url": "https://www.youtube.com/watch?v=uG4yNB362Kk",
+  "image": "https://i.ytimg.com/vi/uG4yNB362Kk/hqdefault.jpg",
+  "publishedAt": "2026-12-17T03:30:31.000Z",
+  "topics": [
+   "Agents",
+   "Teams",
+   "Security & Admin"
+  ]
+ },
+ {
   "id": "youtube:S1mL6FyeL9M",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -46,6 +77,21 @@
   ]
  },
  {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work",
+  "text": "As Copilot and agents become part of your everyday work, you increasingly rely on them to help you complete tasks, make decisions, and move work forward. Just as you expect colleagues to understand your preferences, ways of working, and the context behind what you're doing, you…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
+  "image": null,
+  "publishedAt": "2026-12-16T20:32:33.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
   "id": "blog:https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team",
   "type": "blog",
   "sourceId": "m365-dev-blog",
@@ -58,6 +104,34 @@
   "topics": [
    "Agents",
    "Teams"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
+  "type": "blog",
+  "sourceId": "tc-m365",
+  "source": "Tech Community: Microsoft 365",
+  "title": "How to Build the Enterprise Learning Loop",
+  "text": "Executive summary: the learning loop is the advantage Most enterprises still build agents as isolated applications. They choose a model, write instructions, connect data and tools, launch, and then patch the visible failures. The feedback stays trapped in transcripts, support…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
+  "image": null,
+  "publishedAt": "2026-12-16T18:16:28.000Z",
+  "topics": [
+   "Agents"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with/ba-p/4582460",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Find the Right People, Expertise, Context, and Decisions with Copilot",
+  "text": "How conversations, meetings, and people information come together in Microsoft Copilot, across the apps your teams already use. Imagine you're back from a week away. Your project is due at the end of the week, and the first question waiting for you is simple: Are we still on…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with/ba-p/4582460",
+  "image": null,
+  "publishedAt": "2026-12-16T16:15:22.000Z",
+  "topics": [
+   "Copilot"
   ]
  },
  {
@@ -2648,21 +2722,6 @@
   "publishedAt": "2026-11-18T17:00:09.000Z",
   "topics": [
    "Copilot"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
-  "type": "blog",
-  "sourceId": "tc-copilot",
-  "source": "Tech Community: Copilot",
-  "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work",
-  "text": "As Copilot and agents become part of your everyday work, you increasingly rely on them to help you complete tasks, make decisions, and move work forward. Just as you expect colleagues to understand your preferences, ways of working, and the context behind what you're doing, you…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
-  "image": null,
-  "publishedAt": "2026-11-18T16:08:44.000Z",
-  "topics": [
-   "Copilot",
-   "Agents"
   ]
  },
  {
