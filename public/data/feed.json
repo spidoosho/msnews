@@ -1,5 +1,25 @@
 [
  {
+  "id": "x:2133702748000464936",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "OpenAI's GPT-6.3 Astra is now available in Microsoft Copilot.\n \nUse it in Copilot Cowork, Word, Excel, PowerPoint, and Copilot Studio from responding to a client RFP to running the quarterly revenue forecast. It's also rolling out to Copilot Chat through Frontier. With Work IQ,",
+  "url": "https://x.com/MSFTCopilot/status/2133702748000464936",
+  "image": "https://pbs.twimg.com/media/HZxvVkuX0AAXcvL.jpg",
+  "publishedAt": "2026-12-17T23:15:52.000Z",
+  "topics": [
+   "Copilot",
+   "Copilot Chat",
+   "Copilot Studio",
+   "Cowork",
+   "Excel",
+   "Word",
+   "PowerPoint"
+  ]
+ },
+ {
   "id": "youtube:cQAZtwpQzqc",
   "type": "youtube",
   "sourceId": "yt-copilot",
@@ -133,6 +153,21 @@
   "topics": [
    "Copilot",
    "Excel"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work",
+  "text": "As Copilot and agents become part of your everyday work, you increasingly rely on them to help you complete tasks, make decisions, and move work forward. Just as you expect colleagues to understand your preferences, ways of working, and the context behind what you're doing, you…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
+  "image": null,
+  "publishedAt": "2026-12-16T20:32:33.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
   ]
  },
  {
@@ -2766,21 +2801,6 @@
   "publishedAt": "2026-11-18T17:00:09.000Z",
   "topics": [
    "Copilot"
-  ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
-  "type": "blog",
-  "sourceId": "tc-copilot",
-  "source": "Tech Community: Copilot",
-  "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work",
-  "text": "As Copilot and agents become part of your everyday work, you increasingly rely on them to help you complete tasks, make decisions, and move work forward. Just as you expect colleagues to understand your preferences, ways of working, and the context behind what you're doing, you…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
-  "image": null,
-  "publishedAt": "2026-11-18T16:08:44.000Z",
-  "topics": [
-   "Copilot",
-   "Agents"
   ]
  },
  {
