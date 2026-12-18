@@ -1,5 +1,23 @@
 [
  {
+  "id": "youtube:NU3Q7jD7X7E",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "How Autopilot Runs: Agent 365 Identity and Cloud Compute",
+  "text": "Why does Autopilot keep running when you close your laptop? Every Autopilot in Microsoft Copilot is created as an agent with its own identity in Agent 365, plus dedicated cloud compute to run assigned tasks 24/7. It reaches Microsoft 365 apps like Teams, Outlook and OneDrive,…",
+  "url": "https://www.youtube.com/watch?v=NU3Q7jD7X7E",
+  "image": "https://i.ytimg.com/vi/NU3Q7jD7X7E/hqdefault.jpg",
+  "publishedAt": "2026-12-18T15:00:30.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "Teams",
+   "Outlook",
+   "OneDrive"
+  ]
+ },
+ {
   "id": "youtube:HF08xO_OSEs",
   "type": "youtube",
   "sourceId": "yt-community-learning",
@@ -62,6 +80,21 @@
    "Excel",
    "Word",
    "PowerPoint"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/financebench-the-loop-that-continually-improves-copilot-in-excel/ba-p/4573279",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "FinanceBench: The loop that continually improves Copilot in Excel for Finance work",
+  "text": "Welcome to “Raising the Bar,” a new series exploring how rigorous evaluation helps us continuously improve Microsoft Copilot. We’re kicking off with a deep dive into FinanceBench and the loop behind it: learning from real finance work, building representative evaluations,…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/financebench-the-loop-that-continually-improves-copilot-in-excel/ba-p/4573279",
+  "image": null,
+  "publishedAt": "2026-12-17T18:58:43.000Z",
+  "topics": [
+   "Copilot",
+   "Excel"
   ]
  },
  {
@@ -254,7 +287,7 @@
   "text": "Executive summary: the learning loop is the advantage Most enterprises still build agents as isolated applications. They choose a model, write instructions, connect data and tools, launch, and then patch the visible failures. The feedback stays trapped in transcripts, support…",
   "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
   "image": null,
-  "publishedAt": "2026-12-16T17:00:00.000Z",
+  "publishedAt": "2026-12-16T18:16:28.000Z",
   "topics": [
    "Agents"
   ]
@@ -3727,21 +3760,6 @@
   "image": "https://pbs.twimg.com/media/HXQsLmhXAAA0t85.jpg",
   "publishedAt": "2026-11-16T18:32:17.000Z",
   "topics": []
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/financebench-the-loop-that-continually-improves-copilot-in-excel/ba-p/4573279",
-  "type": "blog",
-  "sourceId": "tc-copilot",
-  "source": "Tech Community: Copilot",
-  "title": "FinanceBench: The loop that continually improves Copilot in Excel for Finance work",
-  "text": "Welcome to “Raising the Bar,” a new series exploring how rigorous evaluation helps us continuously improve Microsoft Copilot. We’re kicking off with a deep dive into FinanceBench and the loop behind it: learning from real finance work, building representative evaluations,…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/financebench-the-loop-that-continually-improves-copilot-in-excel/ba-p/4573279",
-  "image": null,
-  "publishedAt": "2026-11-16T17:29:58.000Z",
-  "topics": [
-   "Copilot",
-   "Excel"
-  ]
  },
  {
   "id": "reddit:t3_1xxv3y7",
