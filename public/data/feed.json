@@ -1,5 +1,50 @@
 [
  {
+  "id": "youtube:HF08xO_OSEs",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Advanced file management and security in SharePoint Embedded",
+  "text": "📺 Discover three advanced SharePoint Embedded capabilities for managing files and access in your applications. Steve Pucelik demonstrates restricted access control (RAC) at the container level through Microsoft Graph, including how security group membership restricts access…",
+  "url": "https://www.youtube.com/watch?v=HF08xO_OSEs",
+  "image": "https://i.ytimg.com/vi/HF08xO_OSEs/hqdefault.jpg",
+  "publishedAt": "2026-12-18T08:00:22.000Z",
+  "topics": [
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:aPQUG3JiRKo",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Copilot, Microsoft 365 & Power Platform community call – 17th of December, 2026",
+  "text": "📺 Microsoft 365 & Power Platform Community call on December 17th, 2026. Recap on news and updates from Microsoft and community projects, followed by demos by the community on the art of possible within Microsoft 365 and Power Platform. ✨ Call included three demos: • Luis Máñez…",
+  "url": "https://www.youtube.com/watch?v=aPQUG3JiRKo",
+  "image": "https://i.ytimg.com/vi/aPQUG3JiRKo/hqdefault.jpg",
+  "publishedAt": "2026-12-18T05:30:18.000Z",
+  "topics": [
+   "Copilot",
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "youtube:_q5kPgKNkgU",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Autopilot in Microsoft Teams: Decision Docs and Meetings",
+  "text": "What does it look like when a whole team works with an AI agent? In a Microsoft Teams thread, Autopilot in Microsoft Copilot flags shipping issues and a purchase order with a 2:00 PM deadline. One @mention, and it finds a time that works for the group, books the meeting once you…",
+  "url": "https://www.youtube.com/watch?v=_q5kPgKNkgU",
+  "image": "https://i.ytimg.com/vi/_q5kPgKNkgU/hqdefault.jpg",
+  "publishedAt": "2026-12-18T03:45:11.000Z",
+  "topics": [
+   "Copilot",
+   "Agents",
+   "Teams"
+  ]
+ },
+ {
   "id": "x:2133702748000464936",
   "type": "x",
   "sourceId": "x-msftcopilot",
@@ -44,6 +89,21 @@
   "url": "https://www.youtube.com/watch?v=qjJvzrgQM70",
   "image": "https://i.ytimg.com/vi/qjJvzrgQM70/hqdefault.jpg",
   "publishedAt": "2026-12-17T17:00:33.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Now available: Work IQ context enhancements for agents",
+  "text": "Work IQ helps Copilot and agents understand your work through three foundational capabilities: context, memory and skills. It already finds the right content for your question, but files aren’t written for AI. A single document can hold scanned pages, tables, charts and dense…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052",
+  "image": null,
+  "publishedAt": "2026-12-17T17:00:00.000Z",
   "topics": [
    "Copilot",
    "Agents"
@@ -194,7 +254,7 @@
   "text": "Executive summary: the learning loop is the advantage Most enterprises still build agents as isolated applications. They choose a model, write instructions, connect data and tools, launch, and then patch the visible failures. The feedback stays trapped in transcripts, support…",
   "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
   "image": null,
-  "publishedAt": "2026-12-16T18:16:28.000Z",
+  "publishedAt": "2026-12-16T17:00:00.000Z",
   "topics": [
    "Agents"
   ]
