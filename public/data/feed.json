@@ -1,5 +1,34 @@
 [
  {
+  "id": "youtube:1MPuwpy0Zk8",
+  "type": "youtube",
+  "sourceId": "yt-mechanics",
+  "source": "Microsoft Mechanics",
+  "title": "Set Up Autopilot in Microsoft Copilot, No Code",
+  "text": "How do you set up Autopilot in Microsoft Copilot? Select Create your Autopilot, pick its shape and color, and give it a name. No coding or technical expertise needed. Your new Autopilot gets its own unique identity and appears in the org chart, reporting to you. ▶ Full video:…",
+  "url": "https://www.youtube.com/watch?v=1MPuwpy0Zk8",
+  "image": "https://i.ytimg.com/vi/1MPuwpy0Zk8/hqdefault.jpg",
+  "publishedAt": "2026-12-18T20:45:38.000Z",
+  "topics": [
+   "Copilot"
+  ]
+ },
+ {
+  "id": "youtube:n6xVNRmRofw",
+  "type": "youtube",
+  "sourceId": "yt-kevin",
+  "source": "Kevin Stratvert",
+  "title": "How to Use ChatGPT Skydive",
+  "text": "Learn how to use ChatGPT Skydive to control your Mac with voice and text. In this beginner tutorial, we walk through setup and permissions, creating and editing charts in Excel, getting step-by-step help in PowerPoint, and working across Gmail and Excel to draft a customer…",
+  "url": "https://www.youtube.com/watch?v=n6xVNRmRofw",
+  "image": "https://i.ytimg.com/vi/n6xVNRmRofw/hqdefault.jpg",
+  "publishedAt": "2026-12-18T19:17:15.000Z",
+  "topics": [
+   "Excel",
+   "PowerPoint"
+  ]
+ },
+ {
   "id": "youtube:NU3Q7jD7X7E",
   "type": "youtube",
   "sourceId": "yt-mechanics",
