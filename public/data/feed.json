@@ -29,6 +29,18 @@
   ]
  },
  {
+  "id": "x:2133971370824650921",
+  "type": "x",
+  "sourceId": "x-microsoft",
+  "source": "@Microsoft",
+  "title": null,
+  "text": "Reposted @satyanadella: As we advance the AI frontier, we must advance safety and security with equal urgency. That’s why we’re accelerating our transition to post-quantum cryptography for our critical products and services by the end of 2027 and helping our customers do the same.",
+  "url": "https://x.com/satyanadella/status/2133971370824650921",
+  "image": null,
+  "publishedAt": "2026-12-18T17:23:33.000Z",
+  "topics": []
+ },
+ {
   "id": "youtube:NU3Q7jD7X7E",
   "type": "youtube",
   "sourceId": "yt-mechanics",
@@ -109,6 +121,20 @@
    "Excel",
    "Word",
    "PowerPoint"
+  ]
+ },
+ {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+  "text": "Different work calls for different models. That's why we bring frontier models from multiple providers into Microsoft Copilot, so you can choose the right one for each task and switch as the work changes. Today, we're adding OpenAI's GPT-6.3 Astra to that lineup. Astra is…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+  "image": null,
+  "publishedAt": "2026-12-17T22:24:10.000Z",
+  "topics": [
+   "Copilot"
   ]
  },
  {
