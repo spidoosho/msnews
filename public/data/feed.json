@@ -1,5 +1,20 @@
 [
  {
+  "id": "youtube:cVdJxSnq6vo",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Terraform for SharePoint: Declarative Site, List, & Tenant Management on CLI for Microsoft 365",
+  "text": "📺 How can you manage SharePoint Online configuration as code instead of relying on scripts and manual admin center changes? Fabian Hutzli introduces his open-source Terraform provider for SharePoint Online, built on top of CLI for Microsoft 365. He explains how declarative…",
+  "url": "https://www.youtube.com/watch?v=cVdJxSnq6vo",
+  "image": "https://i.ytimg.com/vi/cVdJxSnq6vo/hqdefault.jpg",
+  "publishedAt": "2026-12-19T08:10:08.000Z",
+  "topics": [
+   "SharePoint",
+   "Security & Admin"
+  ]
+ },
+ {
   "id": "youtube:1MPuwpy0Zk8",
   "type": "youtube",
   "sourceId": "yt-mechanics",
@@ -10113,21 +10128,6 @@
   "topics": [
    "Copilot",
    "Excel"
-  ]
- },
- {
-  "id": "youtube:yp1q8TiHk1A",
-  "type": "youtube",
-  "sourceId": "yt-lisa",
-  "source": "Lisa Crosbie",
-  "title": "Copilot Cowork Costs Explained (With Real Examples)",
-  "text": "Copilot Cowork is one of the most powerful new capabilities in Microsoft 365 Copilot, but understanding the cost can be challenging. In this video, I walk through how Cowork pricing works, what affects the number of credits used, and most importantly, how to decide when Cowork…",
-  "url": "https://www.youtube.com/watch?v=yp1q8TiHk1A",
-  "image": "https://i.ytimg.com/vi/yp1q8TiHk1A/hqdefault.jpg",
-  "publishedAt": "2026-06-22T13:35:28.000Z",
-  "topics": [
-   "Copilot",
-   "Cowork"
   ]
  }
 ]
