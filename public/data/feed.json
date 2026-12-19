@@ -803,6 +803,21 @@
   ]
  },
  {
+  "id": "blog:https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc",
+  "type": "blog",
+  "sourceId": "ms-365-blog",
+  "source": "Microsoft Copilot Blog",
+  "title": "Every business needs AI FinOps. Here’s what to look for.",
+  "text": "Subscriptions are easy to budget for. Agents doing multi-step work aren't—and that's the spend leaders need new tools to manage. The post Every business needs AI FinOps. Here’s what to look for. appeared first on Microsoft Copilot Blog .",
+  "url": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/",
+  "image": null,
+  "publishedAt": "2026-12-11T18:45:59.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
   "id": "youtube:QXL985QIOVI",
   "type": "youtube",
   "sourceId": "yt-copilot",
