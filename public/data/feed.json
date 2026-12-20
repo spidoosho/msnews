@@ -1,5 +1,19 @@
 [
  {
+  "id": "youtube:l812KBW9kJU",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Power Platform ToolBox – your modern world companion",
+  "text": "📺 Discover Power Platform Toolbox, a free, open-source desktop application for Windows, macOS, and Linux that brings together community-built tools for Power Platform makers and developers. Danish Naglekar walks through installing tools from the marketplace, configuring and…",
+  "url": "https://www.youtube.com/watch?v=l812KBW9kJU",
+  "image": "https://i.ytimg.com/vi/l812KBW9kJU/hqdefault.jpg",
+  "publishedAt": "2026-12-20T08:10:00.000Z",
+  "topics": [
+   "Power Platform"
+  ]
+ },
+ {
   "id": "youtube:cVdJxSnq6vo",
   "type": "youtube",
   "sourceId": "yt-community-learning",
