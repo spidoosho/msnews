@@ -44,6 +44,36 @@
   ]
  },
  {
+  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404",
+  "type": "blog",
+  "sourceId": "tc-copilot",
+  "source": "Tech Community: Copilot",
+  "title": "How we're building a better Copilot for legal work",
+  "text": "Why legal work needs its own evaluations Legal teams live in Word. Contracts are drafted, negotiated, reviewed and signed there, often under time pressure and with real obligations at stake. Copilot for Legal brings AI into that work: answering questions about a contract,…",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404",
+  "image": null,
+  "publishedAt": "2026-12-21T17:08:09.000Z",
+  "topics": [
+   "Copilot",
+   "Word"
+  ]
+ },
+ {
+  "id": "x:2135057799528800620",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "You'll never be found guilty of a weak first draft again.\n\nCVP @drenakusari shows us how to leverage already-approved contract templates and flag anything that still needs an answer with Copilot in Word, helping you create a stronger first draft for legal to review.",
+  "url": "https://x.com/MSFTCopilot/status/2135057799528800620",
+  "image": "https://pbs.twimg.com/media/HaE_wNAWcAAX26j.png",
+  "publishedAt": "2026-12-21T17:00:21.000Z",
+  "topics": [
+   "Copilot",
+   "Word"
+  ]
+ },
+ {
   "id": "youtube:41bD7ZOcy9Y",
   "type": "youtube",
   "sourceId": "yt-shane",
@@ -2422,6 +2452,26 @@
   "topics": []
  },
  {
+  "id": "x:2125318629600231489",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "Reposted @MSFTCopilot: The latest from OpenAI, now in Microsoft Copilot.\n \nGPT-6.2 Sol is rolling out in Copilot Chat, Copilot Cowork, Copilot Studio, and Copilot in Word, Excel, and PowerPoint. \n \nGPT-6.2 Astra is rolling out in Copilot Cowork and Copilot Studio, and is available to Frontier users in",
+  "url": "https://x.com/MSFTCopilot/status/2125318629600231489",
+  "image": "https://pbs.twimg.com/media/HX6mB3kXYAAeSde.jpg",
+  "publishedAt": "2026-11-25T16:14:17.000Z",
+  "topics": [
+   "Copilot",
+   "Copilot Chat",
+   "Copilot Studio",
+   "Cowork",
+   "Excel",
+   "Word",
+   "PowerPoint"
+  ]
+ },
+ {
   "id": "youtube:3oyICVKQ6tc",
   "type": "youtube",
   "sourceId": "yt-mechanics",
@@ -2534,26 +2584,6 @@
   "image": null,
   "publishedAt": "2026-11-24T22:00:42.000Z",
   "topics": []
- },
- {
-  "id": "x:2125318629600231489",
-  "type": "x",
-  "sourceId": "x-msftcopilot",
-  "source": "@MSFTCopilot",
-  "title": null,
-  "text": "The latest from OpenAI, now in Microsoft Copilot.\n \nGPT-6.2 Sol is rolling out in Copilot Chat, Copilot Cowork, Copilot Studio, and Copilot in Word, Excel, and PowerPoint. \n \nGPT-6.2 Astra is rolling out in Copilot Cowork and Copilot Studio, and is available to Frontier users in",
-  "url": "https://x.com/MSFTCopilot/status/2125318629600231489",
-  "image": "https://pbs.twimg.com/media/HX6mB3kXYAAeSde.jpg",
-  "publishedAt": "2026-11-24T20:00:22.000Z",
-  "topics": [
-   "Copilot",
-   "Copilot Chat",
-   "Copilot Studio",
-   "Cowork",
-   "Excel",
-   "Word",
-   "PowerPoint"
-  ]
  },
  {
   "id": "youtube:Ki7gMXXePu4",
