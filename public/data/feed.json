@@ -1,5 +1,20 @@
 [
  {
+  "id": "youtube:xCPb4963wyc",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Introduction to SharePoint MCP tools in Work IQ",
+  "text": "📺 Discover how Microsoft is bringing purpose-built SharePoint tools to agents through Work IQ. Patrick Rodgers explains the SharePoint MCP integration, which exposes tools for discovering and working with lists, creating SharePoint resources, and understanding documents through…",
+  "url": "https://www.youtube.com/watch?v=xCPb4963wyc",
+  "image": "https://i.ytimg.com/vi/xCPb4963wyc/hqdefault.jpg",
+  "publishedAt": "2026-12-22T08:10:37.000Z",
+  "topics": [
+   "Agents",
+   "SharePoint"
+  ]
+ },
+ {
   "id": "youtube:XHPv5bkreOg",
   "type": "youtube",
   "sourceId": "yt-copilot",
@@ -10256,21 +10271,6 @@
    "Copilot",
    "Copilot Studio",
    "Agents"
-  ]
- },
- {
-  "id": "blog:https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance",
-  "type": "blog",
-  "sourceId": "ms-365-blog",
-  "source": "Microsoft Copilot Blog",
-  "title": "Copilot in Excel: Built for the era of Frontier Finance",
-  "text": "Plenty of AI tools claim to be built for finance; Microsoft 365 Copilot in Excel is proving it in practice. The post Copilot in Excel: Built for the era of Frontier Finance appeared first on Microsoft Copilot Blog .",
-  "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/",
-  "image": null,
-  "publishedAt": "2026-06-25T13:00:00.000Z",
-  "topics": [
-   "Copilot",
-   "Excel"
   ]
  }
 ]
