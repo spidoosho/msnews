@@ -375,7 +375,7 @@
   "type": "youtube",
   "sourceId": "yt-kevin",
   "source": "Kevin Stratvert",
-  "title": "How to Use Google's NEW Gemini Agent for FREE",
+  "title": "Google Gemini Agent Tutorial (FREE)",
   "text": "Learn how to use Google's new Gemini Agent for free. In this step-by-step tutorial, I'll show you how to connect Gmail, Google Calendar, and Google Drive, find important emails, draft replies, update your calendar, and get proactive updates. We'll also plan a trip, set up hotel…",
   "url": "https://www.youtube.com/watch?v=9lP8adok1t0",
   "image": "https://i.ytimg.com/vi/9lP8adok1t0/hqdefault.jpg",
@@ -10255,22 +10255,6 @@
   "publishedAt": "2026-06-30T11:43:37.000Z",
   "topics": [
    "Teams"
-  ]
- },
- {
-  "id": "blog:https://www.microsoft.com/en-us/copilot/blog/copilot-studio/building-reliable-voice-agents-a-practical-guide",
-  "type": "blog",
-  "sourceId": "ms-copilot-studio-blog",
-  "source": "Copilot Studio Blog",
-  "title": "Building reliable voice agents: A practical guide",
-  "text": "Learn how to design AI voice agents that handle real conversations, stay reliable under pressure, and scale from prototype to production. The post Building reliable voice agents: A practical guide appeared first on Microsoft Copilot Blog .",
-  "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/building-reliable-voice-agents-a-practical-guide/",
-  "image": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2026/06/MSC24-ASEAN-business-Getty-1366924099-rgb-1920-1024x683.jpg",
-  "publishedAt": "2026-06-25T16:00:00.000Z",
-  "topics": [
-   "Copilot",
-   "Copilot Studio",
-   "Agents"
   ]
  }
 ]
