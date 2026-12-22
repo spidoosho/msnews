@@ -1,5 +1,49 @@
 [
  {
+  "id": "youtube:XHPv5bkreOg",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "Fix grammar, spelling & clarity with Copilot",
+  "text": "Already have something written but want to make it clearer? Learn how Microsoft Copilot can help you rephrase a sentence, improve sentence structure and check spelling and grammar right in Word. You don’t need to start from scratch or write the perfect prompt. Start with a…",
+  "url": "https://www.youtube.com/watch?v=XHPv5bkreOg",
+  "image": "https://i.ytimg.com/vi/XHPv5bkreOg/hqdefault.jpg",
+  "publishedAt": "2026-12-21T23:15:28.000Z",
+  "topics": [
+   "Copilot",
+   "Word"
+  ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/secure-by-design-share-smart-govern-with-confidence-with-sharepoint-embedded-part-3",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "Secure by design: Share smart, govern with confidence with SharePoint Embedded – Part 3",
+  "text": "With this three-part series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside your own Microsoft 365 tenant, under your policies, your identities and your audit log. We take you through the full path:…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-share-smart-govern-with-confidence-with-sharepoint-embedded-part-3/",
+  "image": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/12/ContainerInvite.webp",
+  "publishedAt": "2026-12-21T18:00:26.000Z",
+  "topics": [
+   "SharePoint"
+  ]
+ },
+ {
+  "id": "youtube:yLP2Y3LMRU0",
+  "type": "youtube",
+  "sourceId": "yt-copilot",
+  "source": "Microsoft Copilot",
+  "title": "How to draft up a contract with Copilot in Word",
+  "text": "Reviewing legal contracts just got less complicated. Copilot will take an approved contract template and identify fields that either need information or are missing important details, helping you build a strong first draft and making the handoff to legal less of a headache.…",
+  "url": "https://www.youtube.com/watch?v=yLP2Y3LMRU0",
+  "image": "https://i.ytimg.com/vi/yLP2Y3LMRU0/hqdefault.jpg",
+  "publishedAt": "2026-12-21T18:00:03.000Z",
+  "topics": [
+   "Copilot",
+   "Word"
+  ]
+ },
+ {
   "id": "youtube:41bD7ZOcy9Y",
   "type": "youtube",
   "sourceId": "yt-shane",
@@ -208,6 +252,18 @@
    "Copilot",
    "Excel"
   ]
+ },
+ {
+  "id": "blog:https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in",
+  "type": "blog",
+  "sourceId": "m365-dev-blog",
+  "source": "Microsoft 365 Developer Blog",
+  "title": "Upcoming security change to Microsoft Graph PowerShell interactive sign-in",
+  "text": "Microsoft is strengthening browser-based interactive sign-in for the default Microsoft Graph PowerShell application. Starting February 23, 2027, we will require a secure browser response that restricts authorization codes from being returned in localhost URL query strings. If…",
+  "url": "https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/",
+  "image": null,
+  "publishedAt": "2026-12-17T18:31:52.000Z",
+  "topics": []
  },
  {
   "id": "youtube:cQAZtwpQzqc",
