@@ -2515,6 +2515,26 @@
   "topics": []
  },
  {
+  "id": "x:2125318629600231489",
+  "type": "x",
+  "sourceId": "x-msftcopilot",
+  "source": "@MSFTCopilot",
+  "title": null,
+  "text": "Reposted @MSFTCopilot: The latest from OpenAI, now in Microsoft Copilot.\n \nGPT-6.2 Sol is rolling out in Copilot Chat, Copilot Cowork, Copilot Studio, and Copilot in Word, Excel, and PowerPoint. \n \nGPT-6.2 Astra is rolling out in Copilot Cowork and Copilot Studio, and is available to Frontier users in",
+  "url": "https://x.com/MSFTCopilot/status/2125318629600231489",
+  "image": "https://pbs.twimg.com/media/HX6mB3kXYAAeSde.jpg",
+  "publishedAt": "2026-11-25T16:14:17.000Z",
+  "topics": [
+   "Copilot",
+   "Copilot Chat",
+   "Copilot Studio",
+   "Cowork",
+   "Excel",
+   "Word",
+   "PowerPoint"
+  ]
+ },
+ {
   "id": "youtube:3oyICVKQ6tc",
   "type": "youtube",
   "sourceId": "yt-mechanics",
@@ -2627,26 +2647,6 @@
   "image": null,
   "publishedAt": "2026-11-24T22:00:42.000Z",
   "topics": []
- },
- {
-  "id": "x:2125318629600231489",
-  "type": "x",
-  "sourceId": "x-msftcopilot",
-  "source": "@MSFTCopilot",
-  "title": null,
-  "text": "The latest from OpenAI, now in Microsoft Copilot.\n \nGPT-6.2 Sol is rolling out in Copilot Chat, Copilot Cowork, Copilot Studio, and Copilot in Word, Excel, and PowerPoint. \n \nGPT-6.2 Astra is rolling out in Copilot Cowork and Copilot Studio, and is available to Frontier users in",
-  "url": "https://x.com/MSFTCopilot/status/2125318629600231489",
-  "image": "https://pbs.twimg.com/media/HX6mB3kXYAAeSde.jpg",
-  "publishedAt": "2026-11-24T20:00:22.000Z",
-  "topics": [
-   "Copilot",
-   "Copilot Chat",
-   "Copilot Studio",
-   "Cowork",
-   "Excel",
-   "Word",
-   "PowerPoint"
-  ]
  },
  {
   "id": "youtube:Ki7gMXXePu4",
