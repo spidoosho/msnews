@@ -1324,6 +1324,22 @@
   ]
  },
  {
+  "id": "blog:https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio",
+  "type": "blog",
+  "sourceId": "ms-copilot-studio-blog",
+  "source": "Copilot Studio Blog",
+  "title": "New and improved: MCP apps, msagent CLI, and other powerful agent capabilities in Microsoft Copilot Studio",
+  "text": "Explore what’s new in Copilot Studio, November 2026: MCP apps, agent memory, developer tools, new governance capabilities, and more. The post New and improved: MCP apps, msagent CLI, and other powerful agent capabilities in Microsoft Copilot Studio appeared first on Microsoft…",
+  "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
+  "image": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2026/12/MCP-apps-gif.gif",
+  "publishedAt": "2026-12-09T16:00:00.000Z",
+  "topics": [
+   "Copilot",
+   "Copilot Studio",
+   "Agents"
+  ]
+ },
+ {
   "id": "youtube:0pXzj-uN6Fw",
   "type": "youtube",
   "sourceId": "yt-community-learning",
