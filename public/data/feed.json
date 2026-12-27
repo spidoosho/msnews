@@ -10306,19 +10306,5 @@
   "image": null,
   "publishedAt": "2026-07-02T15:00:00.000Z",
   "topics": []
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-may-2026-build-edition/ba-p/4524613",
-  "type": "blog",
-  "sourceId": "tc-teams",
-  "source": "Tech Community: Teams",
-  "title": "What's New in Microsoft Teams | May 2026 - Build Edition",
-  "text": "It's hard to believe May is over already! You may have noticed this edition of What's new in Teams is landing a few days later than usual — that's intentional. We're publishing alongside Microsoft Build , our annual developer conference where we showcase the latest in AI,…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-may-2026-build-edition/ba-p/4524613",
-  "image": null,
-  "publishedAt": "2026-06-30T11:43:37.000Z",
-  "topics": [
-   "Teams"
-  ]
  }
 ]
