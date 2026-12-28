@@ -1,5 +1,35 @@
 [
  {
+  "id": "youtube:ilKZ87osN1c",
+  "type": "youtube",
+  "sourceId": "yt-shane",
+  "source": "Shane Young",
+  "title": "Only in Vegas! | Power Platform Community Conference 2026 Recap",
+  "text": "Better late than never, right? Back in October, we headed to Las Vegas for the Power Platform Community Conference 2026. We finally got around to finishing our recap video, and there was too much fun not to share it! Between teaching, talking Power Platform, catching up with old…",
+  "url": "https://www.youtube.com/watch?v=ilKZ87osN1c",
+  "image": "https://i.ytimg.com/vi/ilKZ87osN1c/hqdefault.jpg",
+  "publishedAt": "2026-12-28T13:30:38.000Z",
+  "topics": [
+   "Power Platform"
+  ]
+ },
+ {
+  "id": "youtube:2QHk3bYKiaw",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Creating Personal Skills to capture your way of working and portability across SharePoint",
+  "text": "📺 How can you capture your own way of working and reuse it across SharePoint sites? Joe Komban demonstrates Personal Skills in Copilot in SharePoint, explaining how they differ from site-scoped skills and how personal instructions are stored in OneDrive for Business. Starting…",
+  "url": "https://www.youtube.com/watch?v=2QHk3bYKiaw",
+  "image": "https://i.ytimg.com/vi/2QHk3bYKiaw/hqdefault.jpg",
+  "publishedAt": "2026-12-28T08:10:00.000Z",
+  "topics": [
+   "Copilot",
+   "SharePoint",
+   "OneDrive"
+  ]
+ },
+ {
   "id": "youtube:x5USNLxH9x0",
   "type": "youtube",
   "sourceId": "yt-community-learning",
