@@ -10339,17 +10339,5 @@
   "topics": [
    "Copilot"
   ]
- },
- {
-  "id": "blog:https://techcommunity.microsoft.com/t5/microsoft-365-blog/unlock-more-value-from-your-data-with-microsoft-365-archive-and/ba-p/4531401",
-  "type": "blog",
-  "sourceId": "tc-m365",
-  "source": "Tech Community: Microsoft 365",
-  "title": "Unlock more value from your data with Microsoft 365 Archive and partner integrations",
-  "text": "As organizations continue to generate and store growing volumes of data across Microsoft 365, managing that data efficiently is becoming increasingly important. From controlling storage costs to improving AI relevance and maintaining compliance, organizations need a smarter…",
-  "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/unlock-more-value-from-your-data-with-microsoft-365-archive-and/ba-p/4531401",
-  "image": null,
-  "publishedAt": "2026-07-02T15:00:00.000Z",
-  "topics": []
  }
 ]
