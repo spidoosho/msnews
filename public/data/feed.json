@@ -1,5 +1,20 @@
 [
  {
+  "id": "youtube:LNO86Q_68J4",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Introduction on Copilot prompt sample gallery",
+  "text": "📺 Discover the Community Copilot Prompt Gallery and how to contribute your own prompts, agent instructions, and skills. Rabia Williams introduces the PnP community initiative, shares how her first small documentation contribution led to deeper community involvement, and walks…",
+  "url": "https://www.youtube.com/watch?v=LNO86Q_68J4",
+  "image": "https://i.ytimg.com/vi/LNO86Q_68J4/hqdefault.jpg",
+  "publishedAt": "2026-12-29T08:10:33.000Z",
+  "topics": [
+   "Copilot",
+   "Agents"
+  ]
+ },
+ {
   "id": "youtube:ilKZ87osN1c",
   "type": "youtube",
   "sourceId": "yt-shane",
