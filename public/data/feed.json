@@ -1,5 +1,19 @@
 [
  {
+  "id": "youtube:xtQMV-sDJvI",
+  "type": "youtube",
+  "sourceId": "yt-community-learning",
+  "source": "Microsoft Community Learning",
+  "title": "Your First GitHub Repo for Power Platform (Without Becoming a Dev)",
+  "text": "📺 New to GitHub and Power Platform ALM? Ian Tweedie walks through a practical, reusable GitHub Actions template for moving a Power Platform solution from a source environment to a target environment, without requiring you to become a software developer. He demonstrates how to…",
+  "url": "https://www.youtube.com/watch?v=xtQMV-sDJvI",
+  "image": "https://i.ytimg.com/vi/xtQMV-sDJvI/hqdefault.jpg",
+  "publishedAt": "2026-12-30T08:10:24.000Z",
+  "topics": [
+   "Power Platform"
+  ]
+ },
+ {
   "id": "youtube:LNO86Q_68J4",
   "type": "youtube",
   "sourceId": "yt-community-learning",
